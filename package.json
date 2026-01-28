@@ -1,0 +1,22 @@
+{
+  "name": "tavvy-typesense-integration",
+  "version": "1.0.0",
+  "description": "Typesense integration for Tavvy place search",
+  "main": "index.js",
+  "scripts": {
+    "sync:full": "ts-node sync-service.ts full",
+    "sync:us": "ts-node sync-service.ts countries US",
+    "sync:incremental": "ts-node sync-service.ts incremental",
+    "sync:stats": "ts-node sync-service.ts stats",
+    "test:search": "ts-node test-search.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "typesense": "^1.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
