@@ -170,8 +170,8 @@ export async function indexPlace(place: any) {
     longitude: place.longitude,
     category: place.category || '',
     location: [place.latitude, place.longitude],
-  };
-
+    popularity: 0,
+  });
   await typesenseClient.collections('places').documents().upsert(document);
 }
 
@@ -191,6 +191,7 @@ export async function batchIndexPlaces(places: any[]) {
     longitude: place.longitude,
     category: place.category || '',
     location: [place.latitude, place.longitude],
+    popularity: 0,
   }));
 
   // Import in batches of 1000
