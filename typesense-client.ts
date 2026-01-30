@@ -159,18 +159,22 @@ export async function searchPlaces(
  */
 export async function indexPlace(place: any) {
   const document = {
-    fsq_place_id: place.fsq_place_id,
+    fsq_id: place.fsq_place_id,
     name: place.name,
-    name_lower: place.name.toLowerCase(),
-    address: place.address || '',
-    locality: place.locality || '',
-    region: place.region || '',
-    country: place.country,
-    latitude: place.latitude,
-    longitude: place.longitude,
-    category: place.category || '',
-    location: [place.latitude, place.longitude],
-    popularity: 0
+    categories: place.category ? [place.category] : [],
+    location_address: place.address || '',
+    location_locality: place.locality || '',
+    location_region: place.region || '',
+    location_country: place.country,
+    location_postcode: place.postcode || '',
+    geocodes_lat: place.latitude,
+    geocodes_lng: place.longitude,
+    rating: place.rating || 0,
+    popularity: place.popularity || 0,
+    price: place.price || 0,
+    tel: place.tel || '',
+    website: place.website || '',
+    verified: place.verified || false
   };
   await typesenseClient.collections('places').documents().upsert(document);
 }
@@ -180,18 +184,22 @@ export async function indexPlace(place: any) {
  */
 export async function batchIndexPlaces(places: any[]) {
   const documents = places.map((place) => ({
-    fsq_place_id: place.fsq_place_id,
+    fsq_id: place.fsq_place_id,
     name: place.name,
-    name_lower: place.name.toLowerCase(),
-    address: place.address || '',
-    locality: place.locality || '',
-    region: place.region || '',
-    country: place.country,
-    latitude: place.latitude,
-    longitude: place.longitude,
-    category: place.category || '',
-    location: [place.latitude, place.longitude],
-    popularity: 0
+    categories: place.category ? [place.category] : [],
+    location_address: place.address || '',
+    location_locality: place.locality || '',
+    location_region: place.region || '',
+    location_country: place.country,
+    location_postcode: place.postcode || '',
+    geocodes_lat: place.latitude,
+    geocodes_lng: place.longitude,
+    rating: place.rating || 0,
+    popularity: place.popularity || 0,
+    price: place.price || 0,
+    tel: place.tel || '',
+    website: place.website || '',
+    verified: place.verified || false
   }));
 
   // Import in batches of 1000
