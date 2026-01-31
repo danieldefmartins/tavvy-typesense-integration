@@ -184,22 +184,22 @@ export async function indexPlace(place: any) {
  */
 export async function batchIndexPlaces(places: any[]) {
   const documents = places.map((place) => ({
-    fsq_id: place.fsq_place_id,
-    name: place.name,
-    categories: place.category ? [place.category] : [],
+    fsq_id: place.fsq_place_id || place.id || `place_${place.latitude}_${place.longitude}`,
+    name: place.name || 'Unknown',
+    categories: place.fsq_category_labels ? place.fsq_category_labels.split(',') : [],
     location_address: place.address || '',
     location_locality: place.locality || '',
     location_region: place.region || '',
-    location_country: place.country,
+    location_country: place.country || '',
     location_postcode: place.postcode || '',
-    geocodes_lat: place.latitude,
-    geocodes_lng: place.longitude,
-    rating: place.rating || 0,
-    popularity: place.popularity || 0,
-    price: place.price || 0,
+    geocodes_lat: place.latitude || 0,
+    geocodes_lng: place.longitude || 0,
+    rating: 0,
+    popularity: 0,
+    price: 0,
     tel: place.tel || '',
     website: place.website || '',
-    verified: place.verified || false
+    verified: false
   }));
 
   // Import in batches of 1000

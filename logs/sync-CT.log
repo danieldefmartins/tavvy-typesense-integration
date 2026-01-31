@@ -1,10 +1,11 @@
-/home/ubuntu/tavvy-typesense-integration/node_modules/@supabase/supabase-js/src/SupabaseClient.ts:118
-    if (!supabaseKey) throw new Error('supabaseKey is required.')
-                            ^
+/home/ubuntu/tavvy-typesense-integration/node_modules/@supabase/supabase-js/src/lib/helpers.ts:86
+    throw new Error('supabaseUrl is required.')
+          ^
 
 
-Error: supabaseKey is required.
-    at new SupabaseClient (/home/ubuntu/tavvy-typesense-integration/node_modules/@supabase/supabase-js/src/SupabaseClient.ts:118:29)
+Error: supabaseUrl is required.
+    at validateSupabaseUrl (/home/ubuntu/tavvy-typesense-integration/node_modules/@supabase/supabase-js/src/lib/helpers.ts:86:11)
+    at new SupabaseClient (/home/ubuntu/tavvy-typesense-integration/node_modules/@supabase/supabase-js/src/SupabaseClient.ts:117:21)
     at createClient (/home/ubuntu/tavvy-typesense-integration/node_modules/@supabase/supabase-js/src/index.ts:60:10)
     at <anonymous> (/home/ubuntu/tavvy-typesense-integration/sync-usa-by-state.ts:6:18)
     at Object.<anonymous> (/home/ubuntu/tavvy-typesense-integration/sync-usa-by-state.ts:108:1)
@@ -13,6 +14,5 @@ Error: supabaseKey is required.
     at Module.load (node:internal/modules/cjs/loader:1313:32)
     at Function._load (node:internal/modules/cjs/loader:1123:12)
     at TracingChannel.traceSync (node:diagnostics_channel:322:14)
-    at wrapModuleLoad (node:internal/modules/cjs/loader:217:24)
 
 Node.js v22.13.0

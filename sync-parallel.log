@@ -1,0 +1,215 @@
+
+🚀 Starting parallel sync for 35 countries
+📊 Processing 10 countries at a time
+
+
+📦 Processing batch: US, GB, AU, NZ, IE, MX, DE, FR, ES, IT
+
+[US] Starting sync...
+[GB] Starting sync...
+[AU] Starting sync...
+[NZ] Starting sync...
+[IE] Starting sync...
+[MX] Starting sync...
+[DE] Starting sync...
+[FR] Starting sync...
+[ES] Starting sync...
+[IT] Starting sync...
+Indexed 21 / 21 places
+[NZ] Synced 21 places
+[NZ] ✅ Complete! Total: 21 places
+Indexed 13 / 13 places
+[IE] Synced 13 places
+[IE] ✅ Complete! Total: 13 places
+Indexed 147 / 147 places
+[AU] Synced 147 places
+[AU] ✅ Complete! Total: 147 places
+Indexed 301 / 301 places
+[FR] Synced 301 places
+[FR] ✅ Complete! Total: 301 places
+Indexed 192 / 192 places
+[ES] Synced 192 places
+[ES] ✅ Complete! Total: 192 places
+Indexed 283 / 283 places
+[MX] Synced 283 places
+[MX] ✅ Complete! Total: 283 places
+Indexed 255 / 255 places
+[IT] Synced 255 places
+[IT] ✅ Complete! Total: 255 places
+Indexed 386 / 386 places
+[GB] Synced 386 places
+[GB] ✅ Complete! Total: 386 places
+Indexed 482 / 482 places
+[DE] Synced 482 places
+[DE] ✅ Complete! Total: 482 places
+Indexed 1000 / 1000 places
+[US] Synced 1000 places
+Indexed 1000 / 1000 places
+[US] Synced 2000 places
+Indexed 216 / 216 places
+[US] Synced 2216 places
+[US] ✅ Complete! Total: 2216 places
+
+✅ Batch complete!
+   US: 2,216 places
+   GB: 386 places
+   AU: 147 places
+   NZ: 21 places
+   IE: 13 places
+   MX: 283 places
+   DE: 482 places
+   FR: 301 places
+   ES: 192 places
+   IT: 255 places
+
+📦 Processing batch: JP, KR, IN, CN, AR, CL, CO, PE, VE, EC
+
+[JP] Starting sync...
+[KR] Starting sync...
+[IN] Starting sync...
+[CN] Starting sync...
+[AR] Starting sync...
+[CL] Starting sync...
+[CO] Starting sync...
+[PE] Starting sync...
+[VE] Starting sync...
+[EC] Starting sync...
+Indexed 171 / 171 places
+[KR] Synced 171 places
+[KR] ✅ Complete! Total: 171 places
+Indexed 68 / 68 places
+[CN] Synced 68 places
+[CN] ✅ Complete! Total: 68 places
+Indexed 26 / 26 places
+[PE] Synced 26 places
+[PE] ✅ Complete! Total: 26 places
+Indexed 13 / 13 places
+[VE] Synced 13 places
+[VE] ✅ Complete! Total: 13 places
+Indexed 15 / 15 places
+[EC] Synced 15 places
+[EC] ✅ Complete! Total: 15 places
+Indexed 120 / 120 places
+[IN] Synced 120 places
+[IN] ✅ Complete! Total: 120 places
+Indexed 39 / 39 places
+[CO] Synced 39 places
+[CO] ✅ Complete! Total: 39 places
+Indexed 35 / 35 places
+[AR] Synced 35 places
+[AR] ✅ Complete! Total: 35 places
+Indexed 46 / 46 places
+[CL] Synced 46 places
+[CL] ✅ Complete! Total: 46 places
+Indexed 410 / 410 places
+[JP] Synced 410 places
+[JP] ✅ Complete! Total: 410 places
+
+✅ Batch complete!
+   JP: 410 places
+   KR: 171 places
+   IN: 120 places
+   CN: 68 places
+   AR: 35 places
+   CL: 46 places
+   CO: 39 places
+   PE: 26 places
+   VE: 13 places
+   EC: 15 places
+
+📦 Processing batch: NL, BE, CH, AT, PT, SE, NO, DK, FI, PL
+
+[NL] Starting sync...
+[BE] Starting sync...
+[CH] Starting sync...
+[AT] Starting sync...
+[PT] Starting sync...
+[SE] Starting sync...
+[NO] Starting sync...
+[DK] Starting sync...
+[FI] Starting sync...
+[PL] Starting sync...
+Indexed 35 / 35 places
+[PT] Synced 35 places
+[PT] ✅ Complete! Total: 35 places
+Indexed 53 / 53 places
+[CH] Synced 53 places
+[CH] ✅ Complete! Total: 53 places
+Indexed 66 / 66 places
+[SE] Synced 66 places
+[SE] ✅ Complete! Total: 66 places
+Indexed 31 / 31 places
+[NO] Synced 31 places
+[NO] ✅ Complete! Total: 31 places
+Indexed 30 / 30 places
+[DK] Synced 30 places
+[DK] ✅ Complete! Total: 30 places
+Indexed 156 / 156 places
+[PL] Synced 156 places
+[PL] ✅ Complete! Total: 156 places
+Indexed 61 / 61 places
+[FI] Synced 61 places
+[FI] ✅ Complete! Total: 61 places
+Indexed 63 / 63 places
+[AT] Synced 63 places
+[AT] ✅ Complete! Total: 63 places
+Indexed 114 / 114 places
+[NL] Synced 114 places
+[NL] ✅ Complete! Total: 114 places
+Indexed 155 / 155 places
+[BE] Synced 155 places
+[BE] ✅ Complete! Total: 155 places
+
+✅ Batch complete!
+   NL: 114 places
+   BE: 155 places
+   CH: 53 places
+   AT: 63 places
+   PT: 35 places
+   SE: 66 places
+   NO: 31 places
+   DK: 30 places
+   FI: 61 places
+   PL: 156 places
+
+📦 Processing batch: CZ, HU, RO, GR, TR
+
+[CZ] Starting sync...
+[HU] Starting sync...
+[RO] Starting sync...
+[GR] Starting sync...
+[TR] Starting sync...
+Indexed 31 / 31 places
+[HU] Synced 31 places
+[HU] ✅ Complete! Total: 31 places
+Indexed 31 / 31 places
+[RO] Synced 31 places
+[RO] ✅ Complete! Total: 31 places
+Indexed 40 / 40 places
+[GR] Synced 40 places
+[GR] ✅ Complete! Total: 40 places
+Indexed 48 / 48 places
+[CZ] Synced 48 places
+[CZ] ✅ Complete! Total: 48 places
+Indexed 778 / 778 places
+[TR] Synced 778 places
+[TR] ✅ Complete! Total: 778 places
+
+✅ Batch complete!
+   CZ: 48 places
+   HU: 31 places
+   RO: 31 places
+   GR: 40 places
+   TR: 778 places
+
+==================================================
+🎉 ALL COUNTRIES SYNCED!
+==================================================
+
+📊 Summary:
+   Total countries: 35
+   Total places synced: 6,931
+
+✅ Sync complete!
+
+⏱️  Total time: 0 minutes

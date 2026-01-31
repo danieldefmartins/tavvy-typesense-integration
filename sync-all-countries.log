@@ -1,0 +1,132 @@
+========================================
+Tavvy Typesense - Sync All Countries
+========================================
+
+Fetching current sync stats...
+
+Current Status:
+- PostgreSQL Total: 65,686,201
+- Typesense Total: 9,695,159
+- Sync Progress: 14.76%
+- Remaining: 55,991,042
+
+
+========================================
+Starting TIER 1: English-speaking Countries
+Countries: US, GB, AU, NZ, IE
+========================================
+
+Starting sync for countries: US, GB, AU, NZ, IE
+Collection "places" already exists
+
+Syncing places from US...
+Indexed 995 / 995 places
+✓ US: Synced 995 places total
+Indexed 997 / 997 places
+✓ US: Synced 1992 places total
+Indexed 990 / 990 places
+✓ US: Synced 2982 places total
+Indexed 994 / 994 places
+✓ US: Synced 3976 places total
+Indexed 992 / 992 places
+✓ US: Synced 4968 places total
+Indexed 991 / 991 places
+✓ US: Synced 5959 places total
+Indexed 994 / 994 places
+✓ US: Synced 6953 places total
+Indexed 996 / 996 places
+✓ US: Synced 7949 places total
+Indexed 983 / 983 places
+✓ US: Synced 8932 places total
+Indexed 993 / 993 places
+✓ US: Synced 9925 places total
+Indexed 995 / 995 places
+✓ US: Synced 10920 places total
+Indexed 994 / 994 places
+✓ US: Synced 11914 places total
+Indexed 989 / 989 places
+✓ US: Synced 12903 places total
+Indexed 989 / 989 places
+✓ US: Synced 13892 places total
+Indexed 992 / 992 places
+✓ US: Synced 14884 places total
+Indexed 991 / 991 places
+✓ US: Synced 15875 places total
+Indexed 992 / 992 places
+✓ US: Synced 16867 places total
+Indexed 982 / 982 places
+✓ US: Synced 17849 places total
+Indexed 984 / 984 places
+✓ US: Synced 18833 places total
+Indexed 993 / 993 places
+✓ US: Synced 19826 places total
+Indexed 992 / 992 places
+✓ US: Synced 20818 places total
+Indexed 997 / 997 places
+✓ US: Synced 21815 places total
+Indexed 989 / 989 places
+✓ US: Synced 22804 places total
+Indexed 999 / 999 places
+✓ US: Synced 23803 places total
+Indexed 989 / 989 places
+✓ US: Synced 24792 places total
+Indexed 985 / 985 places
+✓ US: Synced 25777 places total
+Indexed 991 / 991 places
+✓ US: Synced 26768 places total
+Indexed 988 / 988 places
+✓ US: Synced 27756 places total
+Indexed 985 / 985 places
+✓ US: Synced 28741 places total
+Indexed 997 / 997 places
+✓ US: Synced 29738 places total
+Indexed 987 / 987 places
+✓ US: Synced 30725 places total
+Indexed 984 / 984 places
+✓ US: Synced 31709 places total
+Indexed 983 / 983 places
+✓ US: Synced 32692 places total
+Indexed 995 / 995 places
+✓ US: Synced 33687 places total
+Indexed 997 / 997 places
+✓ US: Synced 34684 places total
+Indexed 996 / 996 places
+✓ US: Synced 35680 places total
+Indexed 987 / 987 places
+✓ US: Synced 36667 places total
+Indexed 989 / 989 places
+✓ US: Synced 37656 places total
+Indexed 993 / 993 places
+✓ US: Synced 38649 places total
+Indexed 992 / 992 places
+✓ US: Synced 39641 places total
+Indexed 990 / 990 places
+✓ US: Synced 40631 places total
+Indexed 980 / 980 places
+✓ US: Synced 41611 places total
+Indexed 992 / 992 places
+✓ US: Synced 42603 places total
+Indexed 994 / 994 places
+✓ US: Synced 43597 places total
+Indexed 997 / 997 places
+✓ US: Synced 44594 places total
+Indexed 988 / 988 places
+✓ US: Synced 45582 places total
+Indexed 989 / 989 places
+✓ US: Synced 46571 places total
+Indexed 996 / 996 places
+✓ US: Synced 47567 places total
+Indexed 991 / 991 places
+✓ US: Synced 48558 places total
+Indexed 995 / 995 places
+✓ US: Synced 49553 places total
+Indexed 990 / 990 places
+✓ US: Synced 50543 places total
+Indexed 995 / 995 places
+✓ US: Synced 51538 places total
+Indexed 996 / 996 places
+✓ US: Synced 52534 places total
+Indexed 993 / 993 places
+✓ US: Synced 53527 places total
+Indexed 994 / 994 places
+✓ US: Synced 54521 places total

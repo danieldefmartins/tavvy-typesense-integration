@@ -1,18 +1,689 @@
-nohup: ignoring input
-./sync-usa-parallel-fast.sh: line 12: export: `#': not a valid identifier
-./sync-usa-parallel-fast.sh: line 12: export: `#': not a valid identifier
-🇺🇸 Starting PARALLEL USA state sync...
-📊 Syncing 46 states simultaneously
-⚠️  Excluding: CA, TX, FL, NY (will be split separately)
 
-⏳ All 46 states syncing in parallel...
-📊 Monitor progress: tail -f logs/sync-*.log
+🇺🇸 Starting USA State-by-State Parallel Sync
+📊 Regular states: 46
+📊 Large states (special handling): 4
 
+🚀 Syncing regular states in parallel...
 
-🎉 46-STATE SYNC COMPLETE!
+📦 Processing batch: AL, AK, AZ, AR, CO, CT, DE, GA, HI, ID
 
-📊 Summary:
-  States completed: 0
-
-⚠️  Next: Sync large states with locality splits
-    CA, TX, FL, NY need separate handling
+[AL] Starting sync...
+[AK] Starting sync...
+[AZ] Starting sync...
+[AR] Starting sync...
+[CO] Starting sync...
+[CT] Starting sync...
+[DE] Starting sync...
+[GA] Starting sync...
+[HI] Starting sync...
+[ID] Starting sync...
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+[GA] Synced 10,000 places
+Indexed 1000 / 1000 places
+[HI] Synced 10,000 places
+Indexed 1000 / 1000 places
+[AK] Synced 10,000 places
+Indexed 1000 / 1000 places
+[AR] Synced 10,000 places
+Indexed 1000 / 1000 places
+[DE] Synced 10,000 places
+Indexed 1000 / 1000 places
+[CT] Synced 10,000 places
+Indexed 1000 / 1000 places
+[AL] Synced 10,000 places
+Indexed 1000 / 1000 places
+[ID] Synced 10,000 places
+Indexed 1000 / 1000 places
+[AZ] Synced 10,000 places
+Indexed 1000 / 1000 places
+[CO] Synced 10,000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+[HI] Synced 20,000 places
+Indexed 1000 / 1000 places
+[CT] Synced 20,000 places
+Indexed 1000 / 1000 places
+[GA] Synced 20,000 places
+Indexed 1000 / 1000 places
+[DE] Synced 20,000 places
+Indexed 1000 / 1000 places
+[AZ] Synced 20,000 places
+Indexed 1000 / 1000 places
+[AR] Synced 20,000 places
+Indexed 1000 / 1000 places
+[ID] Synced 20,000 places
+Indexed 1000 / 1000 places
+[AK] Synced 20,000 places
+Indexed 1000 / 1000 places
+[AL] Synced 20,000 places
+Indexed 1000 / 1000 places
+[CO] Synced 20,000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+[GA] Synced 30,000 places
+Indexed 1000 / 1000 places
+[HI] Synced 30,000 places
+Indexed 1000 / 1000 places
+[DE] Synced 30,000 places
+Indexed 1000 / 1000 places
+[AR] Synced 30,000 places
+Indexed 1000 / 1000 places
+[AK] Synced 30,000 places
+Indexed 1000 / 1000 places
+[ID] Synced 30,000 places
+Request #1769866488906: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866488906: Sleeping for 0.1s and then retrying request...
+Indexed 1000 / 1000 places
+[AL] Synced 30,000 places
+Indexed 1000 / 1000 places
+[AZ] Synced 30,000 places
+Request #1769866494293: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866494293: Sleeping for 0.1s and then retrying request...
+Indexed 1000 / 1000 places
+[CT] Synced 30,000 places
+Request #1769866496757: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866496757: Sleeping for 0.1s and then retrying request...
+Request #1769866499006: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866499006: Sleeping for 0.1s and then retrying request...
+Request #1769866500601: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866500601: Sleeping for 0.1s and then retrying request...
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+[CO] Synced 30,000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Request #1769866550396: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866550396: Sleeping for 0.1s and then retrying request...
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Request #1769866550396: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866550396: Sleeping for 0.1s and then retrying request...
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Request #1769866550396: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866550396: Sleeping for 0.1s and then retrying request...
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Request #1769866580383: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866580383: Sleeping for 0.1s and then retrying request...
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Request #1769866550396: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866550396: Sleeping for 0.1s and then retrying request...
+[AL] Error: AxiosError: socket hang up
+    at Function.from (/home/ubuntu/tavvy-typesense-integration/node_modules/axios/lib/core/AxiosError.js:7:28)
+    at RedirectableRequest.handleRequestError (/home/ubuntu/tavvy-typesense-integration/node_modules/axios/lib/adapters/http.js:820:25)
+    at RedirectableRequest.emit (node:events:524:28)
+    at eventHandlers.<computed> (/home/ubuntu/tavvy-typesense-integration/node_modules/follow-redirects/index.js:49:24)
+    at ClientRequest.emit (node:events:524:28)
+    at emitErrorEvent (node:_http_client:104:11)
+    at TLSSocket.socketOnEnd (node:_http_client:542:5)
+    at TLSSocket.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (/home/ubuntu/tavvy-typesense-integration/node_modules/axios/lib/core/Axios.js:45:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  isAxiosError: true,
+  code: 'ECONNRESET',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [ [Function: transformRequest] ],
+    transformResponse: [ [Function (anonymous)] ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: Infinity,
+    maxBodyLength: Infinity,
+    env: { FormData: [Function], Blob: [class Blob] },
+    validateStatus: [Function: validateStatus],
+    headers: Object [AxiosHeaders] {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': 'text/plain',
+      'X-TYPESENSE-API-KEY': '231eb42383d0a3a2832f47ec44b817e33692211d9cf2d158f49e5c3e608e6277',
+      'User-Agent': 'axios/1.13.4',
+      'Content-Length': '469299',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    method: 'post',
+    url: 'https://tavvy-typesense-production.up.railway.app:443/collections/places/documents/import',
+    params: { action: 'upsert' },
+    data: '{"fsq_id":"53178331498e63554392a8be","name":"TitleMax Title Loans","categories":["[Business and Professional Services > Financial Service"," Business and Professional Services > Legal Service"," Dining and Drinking > Bar > Apres Ski Bar]"],"location_address":"3983 Government Boulevard","location_locality":"Mobile","location_region":"AL","location_country":"US","location_postcode":"36693","geocodes_lat":30.6363692741201,"geocodes_lng":-88.1410415961463,"rating":0,"popularity":0,"price":0,"tel":"(251) 661-7324","website":"https://www.titlemax.com/store/mobile-hillcrest-al-title-loans/","verified":false}\n' +
+      '{"fsq_id":"ab3e5fc4b3424c64a0fdcfe4","name":"Music Garden","categories":["[Business and Professional Services > Event Service]"],"location_address":"241 Mendel Pkwy E Ste C","location_locality":"Montgomery","location_region":"AL","location_country":"US","location_postcode":"36117","geocodes_lat":32.3799124140815,"geocodes_lng":-86.2013299534767,"rating":0,"popularity":0,"price":0,"tel":"(334) 260-0407","website":"http://www.musicgardenbands.com","verified":false}\n' +
+      '{"fsq_id":"4e118de052b1655efa46dba5","name":"Chevron","categories":["[Travel and Transportation > Fuel Station]"],"location_address":"22997 AL Highway 24","location_locality":"Moulton","location_region":"AL","location_country":"US","location_postcode":"35650","geocodes_lat":34.5398116985482,"geocodes_lng":-87.1562766258162,"rating":0,"popularity":0,"price":0,"tel":"(256) 332-1911","website":"http://www.chevron.com/","verified":false}\n' +
+      '{"fsq_id":"b5bda0f8b0184887ca5aa752","name":"True House Prayer Baptist Church","categories":["[Community and Government > Spiritual Center > Church]"],"location_address":"4100 29th St N","location_locality":"Birmingham","location_region":"AL","location_country":"US","location_postcode":"35207","geocodes_lat":33.5646582303697,"geocodes_lng":-86.8116633419547,"rating":0,"popularity":0,"price":0,"tel":"(205) 841-4805","website":"https://start.cortera.com/.../true-house-of-prayer-baptist-church","verified":false}\n' +
+      '{"fsq_id":"7461320a9c724c0bfdd8e7a9","name":"Restoration Place Church","categories":["[Community and Government > Spiritual Center > Church]"],"location_address":"616 Whispering Pines Rd","location_locality":"Daphne","location_region":"AL","location_country":"US","location_postcode":"36526","geocodes_lat":30.6181311982425,"geocodes_lng":-87.9076077220735,"rating":0,"popularity":0,"price":0,"tel":"(251) 202-9661","website":"http://www.restorationplacechurch.org","verified":false}\n' +
+      '{"fsq_id":"50f595a25262aad623a48514","name":"Nursing Home Law Group PC","categories":[],"location_address":"3829 Lorna Rd Ste 302","location_locality":"Birmingham","location_region":"AL","location_country":"US","location_postcode":"35244","geocodes_lat":33.3537600985925,"geocodes_lng":-86.8264746665955,"rating":0,"popularity":0,"price":0,"tel":"(205) 982-4445","website":"http://www.nursinghomelawgroup.com","verified":false}\n' +
+      '{"fsq_id":"46c4db23eef941ccaad637c9","name":"Ceva Media","categories":[],"location_address":"2707 Little John St SW","location_locality":"Decatur","location_region":"AL","location_country":"US","location_postcode":"35603","geocodes_lat":34.5814741948093,"geocodes_lng":-87.0448120971818,"rating":0,"popularity":0,"price":0,"tel":"(256) 355-3536","website":"http://www.cevamedia.com","verified":false}\n' +
+      '{"fsq_id":"5f107e46eba2290425291b9c","name":"Wells Fargo ATM","categories":["[Business and Professional Services > Financial Service > Banking and Finance > ATM]"],"location_address":"1820 6th Ave SE","location_locality":"Decatur","location_region":"AL","location_country":"US","location_postcode":"35601","geocodes_lat":34.5752649874374,"geocodes_lng":-86.9743629943488,"rating":0,"popularity":0,"price":0,"tel":"(800) 869-3557","website":"https://www.wellsfargo.com/locator/bank/1820__6TH__AVE__SE_DECATUR_AL_35601/","verified":false}\n' +
+      '{"fsq_id":"bbcb28e14bb94ef8d5cc6ea6","name":"Memory Chapel Funeral Home","categories":["[Business and Professional Services > Funeral Home]"],"location_address":"2200 Skyland Blvd E","location_locality":"Tuscaloosa","location_region":"AL","location_country":"US","location_postcode":"35405","geocodes_lat":33.1695933389041,"geocodes_lng":-87.50977727996,"rating":0,"popularity":0,"price":0,"tel":"(205) 553-1430","website":"http://www.memorychapelfuneralhome.com","verified":false}\n' +
+      '{"fsq_id":"4f072c38e4b0ad9c23dc2bf3","name":"Dobbs & Adkins, DMD, LLC","categories":["[Health and Medicine > Dentist]"],"location_address":"417 Main St","location_locality":"Trussville","location_region":"AL","location_country":"US","location_postcode":"35173","geocodes_lat":33.6173145915995,"geocodes_lng":-86.6149746450159,"rating":0,"popularity":0,"price":0,"tel":"(205) 655-4300","website":"http://dobbsadkinsdmd.com","verified":false}\n' +
+      '{"fsq_id":"c11e95959bb7483d88215881","name":"Conecuh County Alabama Economic Development Authority","categories":["[Community and Government > Government Building]"],"location_address":"100 Depot Sq","location_locality":"Evergreen","location_region":"AL","location_country":"US","location_postcode":"36401","geocodes_lat":31.432739,"geocodes_lng":-86.95556,"rating":0,"popularity":0,"price":0,"tel":"(251) 578-1000","website":"https://www.evergreenal.org","verified":false}\n' +
+      '{"fsq_id":"f5f552e9ddc947e9da0538d9","name":"Soho","categories":["[Dining and Drinking > Bakery"," Dining and Drinking > Dessert Shop > Ice Cream Parlor]"],"location_address":"1403 University Blvd","location_locality":"Tuscaloosa","location_region":"AL","location_country":"US","location_postcode":"35401","geocodes_lat":33.2110334333244,"geocodes_lng":-87.5553059975964,"rating":0,"popularity":0,"price":0,"tel":"(205) 752-7421","website":"","verified":false}\n' +
+      '{"fsq_id":"5152255ee4b08876886ae712","name":"Tobacco Express","categories":["[Retail > Smoke Shop]"],"location_address":"11275 Highway 20","location_locality":"","location_region":"AL","location_country":"US","location_postcode":"","geocodes_lat":34.89227,"geocodes_lng":-87.805639,"rating":0,"popularity":0,"price":0,"tel":"(256) 767-4747","website":"","verified":false}\n' +
+      '{"fsq_id":"165364f75aff4236f4d312f3","name":"Jasper City Police Department","categories":["[Community and Government > Government Building > Law Enforcement and Public Safety > Police Station]"],"location_address":"610 10th Ave","location_locality":"Jasper","location_region":"AL","location_country":"US","location_postcode":"35501","geocodes_lat":33.845650191196,"geocodes_lng":-87.2867355455497,"rating":0,"popularity":0,"price":0,"tel":"(205) 384-9617","website":"https://www.jaspercity.com","verified":false}\n' +
+      `{"fsq_id":"a617e499d24ec95dd6784fbd","name":"America's Best Contacts & Eye Glasses","categories":["[Retail > Eyecare Store]"],"location_address":"10200 Eastern Shore Blvd Ste 170","location_locality":"Spanish Fort","location_region":"AL","location_country":"US","location_postcode":"36527","geocodes_lat":30.6642452437458,"geocodes_lng":-87.8478366407716,"rating":0,"popularity":0,"price":0,"tel":"(251) 264-6412","website":"","verified":false}\n` +
+      '{"fsq_id":"4d7d23e8ea35236aeae46523","name":"Hwy 431","categories":["[Travel and Transportation > Road]"],"location_address":"Abbeville, AL","location_locality":"Abbeville","location_region":"AL","location_country":"US","location_postcode":"","geocodes_lat":31.5579480494591,"geocodes_lng":-85.2816419129119,"rating":0,"popularity":0,"price":0,"tel":"","website":"","verified":false}\n' +
+      '{"fsq_id":"2a466818830f439819c3f7db","name":"Freeman Custom Windows","categories":["[Business and Professional Services > Home Improvement Service > Doors and Windows Contractor]"],"location_address":"102 Hodge St","location_locality":"Valley","location_region":"AL","location_country":"US","location_postcode":"36854","geocodes_lat":32.802326607361,"geocodes_lng":-85.1802121374701,"rating":0,"popularity":0,"price":0,"tel":"(334) 756-9728","website":"","verified":false}\n' +
+      '{"fsq_id":"6011b715609fa76916abcb4f","name":"Taco Fiesta","categories":["[Dining and Drinking > Restaurant > Mexican Restaurant > Taco Restaurant]"],"location_address":"405 S McKenzie St","location_locality":"Foley","location_region":"AL","location_country":"US","location_postcode":"36535","geocodes_lat":30.4029330308506,"geocodes_lng":-87.6836649451263,"rating":0,"popularity":0,"price":0,"tel":"(251) 265-1084","website":"","verified":false}\n' +
+      '{"fsq_id":"343d3688fae94ba43af89b7a","name":"Doster Construction Company","categories":["[Business and Professional Services > Home Improvement Service > General Contractor]"],"location_address":"1617 3rd Ave S","location_locality":"Birmingham","location_region":"AL","location_country":"US","location_postcode":"35233","geocodes_lat":33.5073379365369,"geocodes_lng":-86.8073015250084,"rating":0,"popularity":0,"price":0,"tel":"(205) 214-8700","website":"http://www.dosterconstruction.com","verified":false}\n' +
+      `{"fsq_id":"5b68e419c0af57002cf322e9","name":"Jack's Bistro","categories":["[Dining and Drinking > Restaurant > American Restaurant]"],"location_address":"118 W Mobile St","location_locality":"Florence","location_region":"AL","location_country":"US","location_postcode":"35630","geocodes_lat":34.8010579514372,"geocodes_lng":-87.676819644649,"rating":0,"popularity":0,"price":0,"tel":"(256) 349-5429","website":"https://www.jacksplacebistro.com/contact-us","verified":false}\n` +
+      `{"fsq_id":"4be4c7a4cf200f477984123c","name":"Lowe's","categories":["[Retail > Hardware Store"," Retail > Construction Supplies Store"," Retail > Furniture and Home Store > Carpet Store]"],"location_address":"1717 Cherokee Ave SW","location_locality":"Cullman","location_region":"AL","location_country":"US","location_postcode":"35055","geocodes_lat":34.1567779696734,"geocodes_lng":-86.8406746732483,"rating":0,"popularity":0,"price":0,"tel":"(256) 775-0075","website":"https://www.lowes.com/store/AL-Cullman/0313?y_source=1_MTE4Mjk1Ny00NDAtbG9jYXRpb24ud2Vic2l0ZQ==","verified":false}\n` +
+      '{"fsq_id":"9f9c0189d689463423d5db67","name":"Berry Global","ca'... 459296 more characters,
+    allowAbsoluteUrls: true
+  },
+  request: <ref *1> Writable {
+    _events: {
+      close: undefined,
+      error: [Function: handleRequestError],
+      prefinish: undefined,
+      finish: undefined,
+      drain: undefined,
+      response: [Function: handleResponse],
+      socket: [Array],
+      abort: undefined
+    },
+    _writableState: WritableState {
+      highWaterMark: 65536,
+      length: 0,
+      corked: 0,
+      onwrite: [Function: bound onwrite],
+      writelen: 0,
+      bufferedIndex: 0,
+      pendingcb: 0,
+      [Symbol(kState)]: 17580812,
+      [Symbol(kBufferedValue)]: null
+    },
+    _maxListeners: undefined,
+    _options: {
+      maxRedirects: 21,
+      maxBodyLength: Infinity,
+      protocol: 'https:',
+      path: '/collections/places/documents/import?action=upsert',
+      method: 'POST',
+      headers: [Object: null prototype],
+      agents: [Object],
+      auth: undefined,
+      family: undefined,
+      beforeRedirect: [Function: dispatchBeforeRedirect],
+      beforeRedirects: [Object],
+      http2Options: undefined,
+      hostname: 'tavvy-typesense-production.up.railway.app',
+      port: '',
+      agent: undefined,
+      nativeProtocols: [Object],
+      pathname: '/collections/places/documents/import',
+      search: '?action=upsert'
+    },
+    _ended: true,
+    _ending: true,
+    _redirectCount: 0,
+    _redirects: [],
+    _requestBodyLength: 469299,
+    _requestBodyBuffers: [ [Object] ],
+    _eventsCount: 3,
+    _onNativeResponse: [Function (anonymous)],
+    _currentRequest: ClientRequest {
+      _events: [Object: null prototype],
+      _eventsCount: 7,
+      _maxListeners: undefined,
+      outputData: [],
+      outputSize: 0,
+      writable: true,
+      destroyed: true,
+      _last: false,
+      chunkedEncoding: false,
+      shouldKeepAlive: true,
+      maxRequestsOnConnectionReached: false,
+      _defaultKeepAlive: true,
+      useChunkedEncodingByDefault: true,
+      sendDate: false,
+      _removedConnection: false,
+      _removedContLen: false,
+      _removedTE: false,
+      strictContentLength: false,
+      _contentLength: '469299',
+      _hasBody: true,
+      _trailer: '',
+      finished: true,
+      _headerSent: true,
+      _closed: true,
+      _header: 'POST /collections/places/documents/import?action=upsert HTTP/1.1\r\n' +
+        'Accept: application/json, text/plain, */*\r\n' +
+        'Content-Type: text/plain\r\n' +
+        'X-TYPESENSE-API-KEY: 231eb42383d0a3a2832f47ec44b817e33692211d9cf2d158f49e5c3e608e6277\r\n' +
+        'User-Agent: axios/1.13.4\r\n' +
+        'Content-Length: 469299\r\n' +
+        'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+        'Host: tavvy-typesense-production.up.railway.app\r\n' +
+        'Connection: keep-alive\r\n' +
+        '\r\n',
+      _keepAliveTimeout: 0,
+      _onPendingData: [Function: nop],
+      agent: [Agent],
+      socketPath: undefined,
+      method: 'POST',
+      maxHeaderSize: undefined,
+      insecureHTTPParser: undefined,
+      joinDuplicateHeaders: undefined,
+      path: '/collections/places/documents/import?action=upsert',
+      _ended: false,
+      res: null,
+      aborted: false,
+      timeoutCb: [Function: emitRequestTimeout],
+      upgradeOrConnect: false,
+      parser: null,
+      maxHeadersCount: null,
+      reusedSocket: false,
+      host: 'tavvy-typesense-production.up.railway.app',
+      protocol: 'https:',
+      _redirectable: [Circular *1],
+      [Symbol(shapeMode)]: false,
+      [Symbol(kCapture)]: false,
+      [Symbol(kBytesWritten)]: 0,
+      [Symbol(kNeedDrain)]: true,
+      [Symbol(corked)]: 0,
+      [Symbol(kChunkedBuffer)]: [],
+      [Symbol(kChunkedLength)]: 0,
+      [Symbol(kSocket)]: [TLSSocket],
+      [Symbol(kOutHeaders)]: [Object: null prototype],
+      [Symbol(errored)]: null,
+      [Symbol(kHighWaterMark)]: 65536,
+      [Symbol(kRejectNonStandardBodyWrites)]: false,
+      [Symbol(kUniqueHeaders)]: null
+    },
+    _currentUrl: 'https://tavvy-typesense-production.up.railway.app/collections/places/documents/import?action=upsert',
+    _timeout: null,
+    [Symbol(shapeMode)]: true,
+    [Symbol(kCapture)]: false
+  },
+  cause: Error: socket hang up
+      at TLSSocket.socketOnEnd (node:_http_client:542:25)
+      at TLSSocket.emit (node:events:536:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+    code: 'ECONNRESET'
+  }
+}
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Request #1769866592750: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866592750: Sleeping for 0.1s and then retrying request...
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+[HI] Synced 40,000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+[DE] Synced 40,000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Request #1769866638634: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866638634: Sleeping for 0.1s and then retrying request...
+Request #1769866633683: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866633683: Sleeping for 0.1s and then retrying request...
+Request #1769866636776: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866636776: Sleeping for 0.1s and then retrying request...
+Request #1769866636273: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866636273: Sleeping for 0.1s and then retrying request...
+Request #1769866636871: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866636871: Sleeping for 0.1s and then retrying request...
+Request #1769866636044: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866636044: Sleeping for 0.1s and then retrying request...
+Request #1769866636246: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866636246: Sleeping for 0.1s and then retrying request...
+Request #1769866639021: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866639021: Sleeping for 0.1s and then retrying request...
+Request #1769866637214: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866637214: Sleeping for 0.1s and then retrying request...
+Request #1769866622735: Request to Node 0 failed due to "ECONNRESET socket hang up"
+Request #1769866622735: Sleeping for 0.1s and then retrying request...
+Indexed 623 / 623 places
+[AK] Synced 39,623 places
+[AK] ✅ Complete! Total: 39,623 places
+Indexed 1000 / 1000 places
+[GA] Synced 40,000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+Indexed 1000 / 1000 places
+[CO] Synced 40,000 places
