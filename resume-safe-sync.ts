@@ -1,5 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
-import { typesenseClient } from './typesense-client';
+import { typesenseClient, batchIndexPlaces } from './typesense-client';
 import * as fs from 'fs';
 import * as path from 'path';
 
@@ -246,25 +246,8 @@ async function syncCountry(country: string, progress: SyncProgress): Promise<num
 }
 
 async function importToTypesense(places: any[]) {
-  const documents = places.map(place => ({
-    id: place.id || place.fsq_place_id || `place_${place.latitude}_${place.longitude}`,
-    fsq_place_id: place.fsq_place_id || place.id || '',
-    name: place.name || 'Unknown',
-    name_lower: (place.name || 'unknown').toLowerCase(),
-    address: place.address || '',
-    locality: place.locality || '',
-    region: place.region || '',
-    country: place.country || '',
-    latitude: parseFloat(place.latitude) || 0,
-    longitude: parseFloat(place.longitude) || 0,
-    location: [parseFloat(place.latitude) || 0, parseFloat(place.longitude) || 0],
-    category: place.fsq_category_labels ? place.fsq_category_labels.split(',')[0] : '',
-  }));
-
-  // Use upsert mode to avoid deleting existing data
-  await typesenseClient.collections('places').documents().import(documents, {
-    action: 'upsert'
-  });
+  // Use the existing batchIndexPlaces function which has the correct schema
+  await batchIndexPlaces(places);
 }
 
 async function main() {
