@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 echo "🚀 Starting Typesense Bulk Sync Service"
 echo "========================================"
