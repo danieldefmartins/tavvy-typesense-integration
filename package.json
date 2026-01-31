@@ -8,6 +8,8 @@
     "sync:us": "ts-node sync-service.ts countries US",
     "sync:incremental": "ts-node sync-service.ts incremental",
     "sync:stats": "ts-node sync-service.ts stats",
+    "sync:all-countries": "ts-node sync-all-countries.ts",
+    "get:countries": "ts-node get-all-countries.ts",
     "test:search": "ts-node test-search.ts"
   },
   "dependencies": {
