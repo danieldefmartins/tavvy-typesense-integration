@@ -1,26 +1,21 @@
 {
   "name": "tavvy-typesense-integration",
   "version": "1.0.0",
-  "description": "Typesense integration for Tavvy place search",
-  "main": "index.js",
+  "description": "Typesense sync service for Tavvy",
   "scripts": {
-    "sync:full": "ts-node sync-service.ts full",
-    "sync:us": "ts-node sync-service.ts countries US",
-    "sync:incremental": "ts-node sync-service.ts incremental",
-    "sync:stats": "ts-node sync-service.ts stats",
-    "sync:all-countries": "ts-node sync-all-countries.ts",
-    "get:countries": "ts-node get-all-countries.ts",
-    "test:search": "ts-node test-search.ts"
+    "start": "npx tsx sync-service.ts",
+    "sync:usa": "bash start-usa-sync.sh",
+    "sync:br": "npx tsx sync-service.ts BR",
+    "sync:ca": "npx tsx sync-service.ts CA",
+    "sync:all-countries": "npx tsx sync-all-countries.ts",
+    "get-countries": "npx tsx get-all-countries.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.39.0",
-    "typesense": "^1.7.2"
+    "typesense": "^1.7.2",
+    "tsx": "^4.7.0"
   },
-  "devDependencies": {
-    "@types/node": "^20.10.0",
-    "dotenv-cli": "^11.0.0",
-    "ts-node": "^10.9.2",
-    "tsx": "^4.21.0",
-    "typescript": "^5.3.3"
+  "engines": {
+    "node": ">=18.0.0"
   }
 }

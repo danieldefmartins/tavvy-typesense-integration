@@ -1,0 +1,616 @@
+Starting sync for countries: US
+Collection "places" already exists
+
+Syncing places from US...
+ImportError: 0 documents imported successfully, 995 documents failed during import. Use `error.importResults` from the raised exception to get a detailed error reason for each document.
+    at ImportError.TypesenseError (/home/ubuntu/tavvy-typesense-integration/node_modules/typesense/src/Typesense/Errors/TypesenseError.ts:6:10)
+    at new ImportError (/home/ubuntu/tavvy-typesense-integration/node_modules/typesense/src/Typesense/Errors/ImportError.ts:7:10)
+    at Documents.<anonymous> (/home/ubuntu/tavvy-typesense-integration/node_modules/typesense/src/Typesense/Documents.ts:360:15)
+    at step (/home/ubuntu/tavvy-typesense-integration/node_modules/typesense/lib/Typesense/Documents.js:48:23)
+    at Object.next (/home/ubuntu/tavvy-typesense-integration/node_modules/typesense/lib/Typesense/Documents.js:29:53)
+    at fulfilled (/home/ubuntu/tavvy-typesense-integration/node_modules/typesense/lib/Typesense/Documents.js:20:58)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  importResults: [
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00000699f4ae4f853c03541c","name":"Sunoco","name_lower":"sunoco","address":"110 County Road 381","locality":"Wewahitchka","region":"FL","country":"US","latitude":30.0406236939481,"longitude":-85.1840707859555,"category":"","location":[30.0406236939481,-85.1840707859555]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000006cdd50e494d385818b3","name":"Schuylkill Mobile Fone","name_lower":"schuylkill mobile fone","address":"210 W Market St","locality":"Pottsville","region":"PA","country":"US","latitude":40.6853874425819,"longitude":-76.1970944126036,"category":"","location":[40.6853874425819,-76.1970944126036]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000006cdd50e494d385818b3","name":"Schuylkill Mobile Fone","name_lower":"schuylkill mobile fone","address":"210 W Market St","locality":"Pottsville","region":"PA","country":"US","latitude":40.6853874425819,"longitude":-76.1970944126036,"category":"","location":[40.6853874425819,-76.1970944126036]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00000ba3164c45f9aac8f72a","name":"Hayward Construction","name_lower":"hayward construction","address":"19470 Gum Rd","locality":"Joplin","region":"MO","country":"US","latitude":37.155147420626,"longitude":-94.4103417285038,"category":"","location":[37.155147420626,-94.4103417285038]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00000ba3164c45f9aac8f72a","name":"Hayward Construction","name_lower":"hayward construction","address":"19470 Gum Rd","locality":"Joplin","region":"MO","country":"US","latitude":37.155147420626,"longitude":-94.4103417285038,"category":"","location":[37.155147420626,-94.4103417285038]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00000d061900466d3aea342f","name":"ServiceMaster Clean","name_lower":"servicemaster clean","address":"38 Chapel St","locality":"Mount Morris","region":"NY","country":"US","latitude":42.7248866935133,"longitude":-77.8756188623677,"category":"","location":[42.7248866935133,-77.8756188623677]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000124b651b41ce82e4b4ee","name":"Mazur Painting Contractors","name_lower":"mazur painting contractors","address":"6843 Forsythe Dr","locality":"Panama City","region":"FL","country":"US","latitude":30.1219218386933,"longitude":-85.5692614231429,"category":"","location":[30.1219218386933,-85.5692614231429]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000124b651b41ce82e4b4ee","name":"Mazur Painting Contractors","name_lower":"mazur painting contractors","address":"6843 Forsythe Dr","locality":"Panama City","region":"FL","country":"US","latitude":30.1219218386933,"longitude":-85.5692614231429,"category":"","location":[30.1219218386933,-85.5692614231429]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000127818a4483343ab3cc3","name":"La Vista Motel","name_lower":"la vista motel","address":"8035 Lincoln Blvd","locality":"Los Angeles","region":"CA","country":"US","latitude":33.9636852712265,"longitude":-118.422854868496,"category":"","location":[33.9636852712265,-118.422854868496]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000127818a4483343ab3cc3","name":"La Vista Motel","name_lower":"la vista motel","address":"8035 Lincoln Blvd","locality":"Los Angeles","region":"CA","country":"US","latitude":33.9636852712265,"longitude":-118.422854868496,"category":"","location":[33.9636852712265,-118.422854868496]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000127818a4483343ab3cc3","name":"La Vista Motel","name_lower":"la vista motel","address":"8035 Lincoln Blvd","locality":"Los Angeles","region":"CA","country":"US","latitude":33.9636852712265,"longitude":-118.422854868496,"category":"","location":[33.9636852712265,-118.422854868496]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000012d8f68a47743c4fb837","name":"Natural Health Care Center and Spa","name_lower":"natural health care center and spa","address":"402 S Prospectors Rd","locality":"Diamond Bar","region":"CA","country":"US","latitude":34.0176931246991,"longitude":-117.812161447377,"category":"","location":[34.0176931246991,-117.812161447377]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000013b1045149e1187379ca","name":"World Class Speed","name_lower":"world class speed","address":"3601 N Military Trl","locality":"Boca Raton","region":"FL","country":"US","latitude":26.3845368771979,"longitude":-80.1255023076503,"category":"","location":[26.3845368771979,-80.1255023076503]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000013b1045149e1187379ca","name":"World Class Speed","name_lower":"world class speed","address":"3601 N Military Trl","locality":"Boca Raton","region":"FL","country":"US","latitude":26.3845368771979,"longitude":-80.1255023076503,"category":"","location":[26.3845368771979,-80.1255023076503]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000013b1045149e1187379ca","name":"World Class Speed","name_lower":"world class speed","address":"3601 N Military Trl","locality":"Boca Raton","region":"FL","country":"US","latitude":26.3845368771979,"longitude":-80.1255023076503,"category":"","location":[26.3845368771979,-80.1255023076503]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000013e09aec4f9cd09a5c8d","name":"Hair Studio","name_lower":"hair studio","address":"3256 W 26th St Ste 2","locality":"Erie","region":"PA","country":"US","latitude":42.0852668269821,"longitude":-80.1444616842543,"category":"","location":[42.0852668269821,-80.1444616842543]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000013e09aec4f9cd09a5c8d","name":"Hair Studio","name_lower":"hair studio","address":"3256 W 26th St Ste 2","locality":"Erie","region":"PA","country":"US","latitude":42.0852668269821,"longitude":-80.1444616842543,"category":"","location":[42.0852668269821,-80.1444616842543]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00001463fcf046da9442c244","name":"JMD Capital","name_lower":"jmd capital","address":"918 E Green St","locality":"Pasadena","region":"CA","country":"US","latitude":34.1438547006972,"longitude":-118.131851151696,"category":"","location":[34.1438547006972,-118.131851151696]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000016f6601944fb1c9a5b55","name":"Ce Qur","name_lower":"ce qur","address":"734 Forest St Ste 100","locality":"Marlborough","region":"MA","country":"US","latitude":42.3202820430219,"longitude":-71.5910347380035,"category":"","location":[42.3202820430219,-71.5910347380035]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000016f6601944fb1c9a5b55","name":"Ce Qur","name_lower":"ce qur","address":"734 Forest St Ste 100","locality":"Marlborough","region":"MA","country":"US","latitude":42.3202820430219,"longitude":-71.5910347380035,"category":"","location":[42.3202820430219,-71.5910347380035]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: `{"fsq_place_id":"00001899c76b471c6c64911f","name":"Florida's Blue Sky Realty","name_lower":"florida's blue sky realty","address":"1231 N Sidiki Pt","locality":"Inverness","region":"FL","country":"US","latitude":28.8802548083518,"longitude":-82.3022067686086,"category":"","location":[28.8802548083518,-82.3022067686086]}`,
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: `{"fsq_place_id":"000018afddca42a55559b399","name":"Turner's Septic Service","name_lower":"turner's septic service","address":"120 Foerster Ln","locality":"Pomona Park","region":"FL","country":"US","latitude":29.4862183344733,"longitude":-81.6129106088722,"category":"","location":[29.4862183344733,-81.6129106088722]}`,
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00001a0d0664449d7d60c5d6","name":"Best Limousine & Transportation","name_lower":"best limousine & transportation","address":"7472 Warner Ave","locality":"Huntington Beach","region":"CA","country":"US","latitude":33.7150668219449,"longitude":-117.998173416469,"category":"","location":[33.7150668219449,-117.998173416469]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00001a0d0664449d7d60c5d6","name":"Best Limousine & Transportation","name_lower":"best limousine & transportation","address":"7472 Warner Ave","locality":"Huntington Beach","region":"CA","country":"US","latitude":33.7150668219449,"longitude":-117.998173416469,"category":"","location":[33.7150668219449,-117.998173416469]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00001e8b1ec2430008372409","name":"Bridging The Gap Project","name_lower":"bridging the gap project","address":"2100 Parklake Dr NE Ste H","locality":"Atlanta","region":"GA","country":"US","latitude":33.847544,"longitude":-84.2502,"category":"","location":[33.847544,-84.2502]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00001e8b1ec2430008372409","name":"Bridging The Gap Project","name_lower":"bridging the gap project","address":"2100 Parklake Dr NE Ste H","locality":"Atlanta","region":"GA","country":"US","latitude":33.847544,"longitude":-84.2502,"category":"","location":[33.847544,-84.2502]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00001ef4dc6b4356ce044755","name":"Es Original","name_lower":"es original","address":"1029 Chestnut St","locality":"Newton","region":"MA","country":"US","latitude":42.3134414727126,"longitude":-71.2255919409136,"category":"","location":[42.3134414727126,-71.2255919409136]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00002487a7544ee3ae8f1637","name":"M5 Services","name_lower":"m5 services","address":"5441 Tequesta Dr","locality":"West Bloomfield","region":"MI","country":"US","latitude":42.5612816364396,"longitude":-83.3895819173191,"category":"","location":[42.5612816364396,-83.3895819173191]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00002487a7544ee3ae8f1637","name":"M5 Services","name_lower":"m5 services","address":"5441 Tequesta Dr","locality":"West Bloomfield","region":"MI","country":"US","latitude":42.5612816364396,"longitude":-83.3895819173191,"category":"","location":[42.5612816364396,-83.3895819173191]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000253abab34ad501b113da","name":"Arbor Occupational Medicine","name_lower":"arbor occupational medicine","address":"1860 Industrial Cir Ste D","locality":"Longmont","region":"CO","country":"US","latitude":40.1471400327221,"longitude":-105.125773691708,"category":"","location":[40.1471400327221,-105.125773691708]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000337d31ca42af2c65824a","name":"DogWatch of Alaska","name_lower":"dogwatch of alaska","address":"5100 Arctic Blvd Unit N","locality":"Anchorage","region":"AK","country":"US","latitude":61.1744949734753,"longitude":-149.898184766905,"category":"","location":[61.1744949734753,-149.898184766905]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000337d31ca42af2c65824a","name":"DogWatch of Alaska","name_lower":"dogwatch of alaska","address":"5100 Arctic Blvd Unit N","locality":"Anchorage","region":"AK","country":"US","latitude":61.1744949734753,"longitude":-149.898184766905,"category":"","location":[61.1744949734753,-149.898184766905]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000365a177145774ba5abe8","name":"Fountain Technology and Design","name_lower":"fountain technology and design","address":"5637 SW Cheltenham Dr","locality":"Portland","region":"OR","country":"US","latitude":45.4822580234854,"longitude":-122.692940539608,"category":"","location":[45.4822580234854,-122.692940539608]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00003a5c7d61477ff833529b","name":"Richard Jules Rick CPA","name_lower":"richard jules rick cpa","address":"4421 Conlin St Ste 102","locality":"Metairie","region":"LA","country":"US","latitude":30.0179734255564,"longitude":-90.1975386521964,"category":"","location":[30.0179734255564,-90.1975386521964]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00003a5c7d61477ff833529b","name":"Richard Jules Rick CPA","name_lower":"richard jules rick cpa","address":"4421 Conlin St Ste 102","locality":"Metairie","region":"LA","country":"US","latitude":30.0179734255564,"longitude":-90.1975386521964,"category":"","location":[30.0179734255564,-90.1975386521964]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00003bb0920c4cd0292d0762","name":"ATM","name_lower":"atm","address":"100 E Elm St","locality":"Gaston","region":"IN","country":"US","latitude":40.3140682555815,"longitude":-85.5003407863886,"category":"","location":[40.3140682555815,-85.5003407863886]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00003e866ea84bbe170473f7","name":"Contract Purchasing","name_lower":"contract purchasing","address":"10573 W Pico Blvd # 208","locality":"Los Angeles","region":"CA","country":"US","latitude":34.0440494283724,"longitude":-118.421564626949,"category":"","location":[34.0440494283724,-118.421564626949]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00003f621a574fba0c9c3a72","name":"Our House Early Learning Center","name_lower":"our house early learning center","address":"1426 New Schuylkill Rd","locality":"Pottstown","region":"PA","country":"US","latitude":40.2272448439665,"longitude":-75.6242103646256,"category":"","location":[40.2272448439665,-75.6242103646256]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000402fa03c49729e84084e","name":"Anchorage Downtown Bed & Breakfast At Raspberry Meadows","name_lower":"anchorage downtown bed & breakfast at raspberry meadows","address":"1401 W 13th Ave","locality":"Anchorage","region":"AK","country":"US","latitude":61.2099644866524,"longitude":-149.909907747476,"category":"","location":[61.2099644866524,-149.909907747476]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000405697324cfe33b91885","name":"Compuelectric","name_lower":"compuelectric","address":"14951 Walden Springs Way Apt 112","locality":"Jacksonville","region":"FL","country":"US","latitude":30.1055984301481,"longitude":-81.4831180233961,"category":"","location":[30.1055984301481,-81.4831180233961]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000405697324cfe33b91885","name":"Compuelectric","name_lower":"compuelectric","address":"14951 Walden Springs Way Apt 112","locality":"Jacksonville","region":"FL","country":"US","latitude":30.1055984301481,"longitude":-81.4831180233961,"category":"","location":[30.1055984301481,-81.4831180233961]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000405697324cfe33b91885","name":"Compuelectric","name_lower":"compuelectric","address":"14951 Walden Springs Way Apt 112","locality":"Jacksonville","region":"FL","country":"US","latitude":30.1055984301481,"longitude":-81.4831180233961,"category":"","location":[30.1055984301481,-81.4831180233961]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000469933d84e7167aeff48","name":"Feinberg Day Kramer Alberti Lim Tonkovich Belloli Burlingame","name_lower":"feinberg day kramer alberti lim tonkovich belloli burlingame","address":"577 Airport Blvd Ste 250","locality":"Burlingame","region":"CA","country":"US","latitude":37.5892001380224,"longitude":-122.342501100182,"category":"","location":[37.5892001380224,-122.342501100182]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000489c436b4fba0b57e37d","name":"Judy Construction Company","name_lower":"judy construction company","address":"1301 Ellistown Rd","locality":"Knoxville","region":"TN","country":"US","latitude":36.0440834170141,"longitude":-83.7920751960995,"category":"","location":[36.0440834170141,-83.7920751960995]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000489c436b4fba0b57e37d","name":"Judy Construction Company","name_lower":"judy construction company","address":"1301 Ellistown Rd","locality":"Knoxville","region":"TN","country":"US","latitude":36.0440834170141,"longitude":-83.7920751960995,"category":"","location":[36.0440834170141,-83.7920751960995]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000489c436b4fba0b57e37d","name":"Judy Construction Company","name_lower":"judy construction company","address":"1301 Ellistown Rd","locality":"Knoxville","region":"TN","country":"US","latitude":36.0440834170141,"longitude":-83.7920751960995,"category":"","location":[36.0440834170141,-83.7920751960995]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000048fd1e5749b9c597b19a","name":"Cottonwood Apartments","name_lower":"cottonwood apartments","address":"1981 Cottonwood Pl","locality":"Covington","region":"TN","country":"US","latitude":35.5363292548857,"longitude":-89.6625316662874,"category":"","location":[35.5363292548857,-89.6625316662874]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00004a7d58b441886f929f46","name":"1st Choice Driver Improvement Center","name_lower":"1st choice driver improvement center","address":"8471 Lavonia Hwy","locality":"Lavonia","region":"GA","country":"US","latitude":34.4261554751107,"longitude":-83.0762489760173,"category":"","location":[34.4261554751107,-83.0762489760173]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00004a7d58b441886f929f46","name":"1st Choice Driver Improvement Center","name_lower":"1st choice driver improvement center","address":"8471 Lavonia Hwy","locality":"Lavonia","region":"GA","country":"US","latitude":34.4261554751107,"longitude":-83.0762489760173,"category":"","location":[34.4261554751107,-83.0762489760173]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00004a9bb9804b8142370448","name":"Forge Construction","name_lower":"forge construction","address":"5324 S Junett St","locality":"Tacoma","region":"WA","country":"US","latitude":47.2081134053199,"longitude":-122.475295860726,"category":"","location":[47.2081134053199,-122.475295860726]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00004a9bb9804b8142370448","name":"Forge Construction","name_lower":"forge construction","address":"5324 S Junett St","locality":"Tacoma","region":"WA","country":"US","latitude":47.2081134053199,"longitude":-122.475295860726,"category":"","location":[47.2081134053199,-122.475295860726]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00004b7036a64ff85cb6e46b","name":"Khm","name_lower":"khm","address":"3071 W Olympic Blvd Apt 108","locality":"Los Angeles","region":"CA","country":"US","latitude":34.0528716693882,"longitude":-118.302509405107,"category":"","location":[34.0528716693882,-118.302509405107]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00004be7f62e4eb16d69bf97","name":"Chambers Real Estate Services","name_lower":"chambers real estate services","address":"1393 N Bristol Ave","locality":"Springfield","region":"MO","country":"US","latitude":37.2214207509388,"longitude":-93.2052385154686,"category":"","location":[37.2214207509388,-93.2052385154686]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00004be7f62e4eb16d69bf97","name":"Chambers Real Estate Services","name_lower":"chambers real estate services","address":"1393 N Bristol Ave","locality":"Springfield","region":"MO","country":"US","latitude":37.2214207509388,"longitude":-93.2052385154686,"category":"","location":[37.2214207509388,-93.2052385154686]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00004f98a7a7121ae472dd97","name":"Cho Cho, MD","name_lower":"cho cho, md","address":"1088 W Baltimore Pike Ste 2208","locality":"Media","region":"PA","country":"US","latitude":39.9117972639597,"longitude":-75.4309627729794,"category":"","location":[39.9117972639597,-75.4309627729794]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00004f98a7a7121ae472dd97","name":"Cho Cho, MD","name_lower":"cho cho, md","address":"1088 W Baltimore Pike Ste 2208","locality":"Media","region":"PA","country":"US","latitude":39.9117972639597,"longitude":-75.4309627729794,"category":"","location":[39.9117972639597,-75.4309627729794]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000050fddcb84024489fd7a2","name":"Stripay Robert","name_lower":"stripay robert","address":"13821 Skyview Dr","locality":"Sugar Land","region":"TX","country":"US","latitude":29.6522317047387,"longitude":-95.6285262123236,"category":"","location":[29.6522317047387,-95.6285262123236]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000529da104ec679bf3b610","name":"InsurTech Insurance Solutions","name_lower":"insurtech insurance solutions","address":"14726 Ramona Ave","locality":"Chino","region":"CA","country":"US","latitude":33.9857508286778,"longitude":-117.707096686737,"category":"","location":[33.9857508286778,-117.707096686737]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000529da104ec679bf3b610","name":"InsurTech Insurance Solutions","name_lower":"insurtech insurance solutions","address":"14726 Ramona Ave","locality":"Chino","region":"CA","country":"US","latitude":33.9857508286778,"longitude":-117.707096686737,"category":"","location":[33.9857508286778,-117.707096686737]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000053302f52475959a23d11","name":"Sandys Place","name_lower":"sandys place","address":"2404 Orange Ave NE # NE-6223","locality":"Roanoke","region":"VA","country":"US","latitude":37.2912860305686,"longitude":-79.9090634483117,"category":"","location":[37.2912860305686,-79.9090634483117]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000053302f52475959a23d11","name":"Sandys Place","name_lower":"sandys place","address":"2404 Orange Ave NE # NE-6223","locality":"Roanoke","region":"VA","country":"US","latitude":37.2912860305686,"longitude":-79.9090634483117,"category":"","location":[37.2912860305686,-79.9090634483117]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000053302f52475959a23d11","name":"Sandys Place","name_lower":"sandys place","address":"2404 Orange Ave NE # NE-6223","locality":"Roanoke","region":"VA","country":"US","latitude":37.2912860305686,"longitude":-79.9090634483117,"category":"","location":[37.2912860305686,-79.9090634483117]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000057a79bb54711eeba848b","name":"Curves","name_lower":"curves","address":"3142 Dallas Hgh Shls Hwy","locality":"Dallas","region":"NC","country":"US","latitude":35.3188561100667,"longitude":-81.1897083957475,"category":"","location":[35.3188561100667,-81.1897083957475]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000057a79bb54711eeba848b","name":"Curves","name_lower":"curves","address":"3142 Dallas Hgh Shls Hwy","locality":"Dallas","region":"NC","country":"US","latitude":35.3188561100667,"longitude":-81.1897083957475,"category":"","location":[35.3188561100667,-81.1897083957475]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000057a79bb54711eeba848b","name":"Curves","name_lower":"curves","address":"3142 Dallas Hgh Shls Hwy","locality":"Dallas","region":"NC","country":"US","latitude":35.3188561100667,"longitude":-81.1897083957475,"category":"","location":[35.3188561100667,-81.1897083957475]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000058dd24e6420357989519","name":"Ulery Construction","name_lower":"ulery construction","address":"201 W Marion St","locality":"Elkhart","region":"IN","country":"US","latitude":41.6824075324591,"longitude":-85.9730579541451,"category":"","location":[41.6824075324591,-85.9730579541451]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00006386eeb04d16907781a7","name":"Bunkhouse Bar-B-Que & Burgers","name_lower":"bunkhouse bar-b-que & burgers","address":"35611 State Route 507 S","locality":"McKenna","region":"WA","country":"US","latitude":46.9350257411614,"longitude":-122.556226637265,"category":"","location":[46.9350257411614,-122.556226637265]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00006386eeb04d16907781a7","name":"Bunkhouse Bar-B-Que & Burgers","name_lower":"bunkhouse bar-b-que & burgers","address":"35611 State Route 507 S","locality":"McKenna","region":"WA","country":"US","latitude":46.9350257411614,"longitude":-122.556226637265,"category":"","location":[46.9350257411614,-122.556226637265]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000063960e324763c31866b4","name":"Appraisal Services Of Se Texas","name_lower":"appraisal services of se texas","address":"277 N 18th St Ste 3","locality":"Beaumont","region":"TX","country":"US","latitude":30.0833861911619,"longitude":-94.137989588866,"category":"","location":[30.0833861911619,-94.137989588866]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00006877f06746b396386bd8","name":"Peter L Kopelson","name_lower":"peter l kopelson","address":"414 N Camden Dr Ste 640","locality":"Beverly Hills","region":"CA","country":"US","latitude":34.0691077939591,"longitude":-118.404175801166,"category":"","location":[34.0691077939591,-118.404175801166]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00006877f06746b396386bd8","name":"Peter L Kopelson","name_lower":"peter l kopelson","address":"414 N Camden Dr Ste 640","locality":"Beverly Hills","region":"CA","country":"US","latitude":34.0691077939591,"longitude":-118.404175801166,"category":"","location":[34.0691077939591,-118.404175801166]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00006c9bd7fdb9b5d8aac23b","name":"Rishi Basnyat, MD","name_lower":"rishi basnyat, md","address":"4200 E Camelback Rd Ste 202","locality":"Phoenix","region":"AZ","country":"US","latitude":33.5100096105856,"longitude":-111.988579091463,"category":"","location":[33.5100096105856,-111.988579091463]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00006c9bd7fdb9b5d8aac23b","name":"Rishi Basnyat, MD","name_lower":"rishi basnyat, md","address":"4200 E Camelback Rd Ste 202","locality":"Phoenix","region":"AZ","country":"US","latitude":33.5100096105856,"longitude":-111.988579091463,"category":"","location":[33.5100096105856,-111.988579091463]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00006c9bd7fdb9b5d8aac23b","name":"Rishi Basnyat, MD","name_lower":"rishi basnyat, md","address":"4200 E Camelback Rd Ste 202","locality":"Phoenix","region":"AZ","country":"US","latitude":33.5100096105856,"longitude":-111.988579091463,"category":"","location":[33.5100096105856,-111.988579091463]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00006ce43e5011165d71abc1","name":"Auto Value","name_lower":"auto value","address":"308 W Wood St","locality":"Albany","region":"MO","country":"US","latitude":40.2469191705606,"longitude":-94.3344003732085,"category":"","location":[40.2469191705606,-94.3344003732085]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00006e48db1a4341b991c83e","name":"Blue Rhino","name_lower":"blue rhino","address":"921 S 42nd St # 2167","locality":"Mount Vernon","region":"IL","country":"US","latitude":38.3055210606078,"longitude":-88.9429137955599,"category":"","location":[38.3055210606078,-88.9429137955599]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00006e48db1a4341b991c83e","name":"Blue Rhino","name_lower":"blue rhino","address":"921 S 42nd St # 2167","locality":"Mount Vernon","region":"IL","country":"US","latitude":38.3055210606078,"longitude":-88.9429137955599,"category":"","location":[38.3055210606078,-88.9429137955599]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000707389854a3ee8064e03","name":"Lcci","name_lower":"lcci","address":"11835 W Olympic Blvd","locality":"Los Angeles","region":"CA","country":"US","latitude":34.0332719266713,"longitude":-118.451812978916,"category":"","location":[34.0332719266713,-118.451812978916]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000730a528f433df8bcf579","name":"Head Trip Salon","name_lower":"head trip salon","address":"2211 Memorial Blvd","locality":"Springfield","region":"TN","country":"US","latitude":36.4912556436637,"longitude":-86.8727378145927,"category":"","location":[36.4912556436637,-86.8727378145927]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000730a528f433df8bcf579","name":"Head Trip Salon","name_lower":"head trip salon","address":"2211 Memorial Blvd","locality":"Springfield","region":"TN","country":"US","latitude":36.4912556436637,"longitude":-86.8727378145927,"category":"","location":[36.4912556436637,-86.8727378145927]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000073fbb4174e7838f9f772","name":"Winshield Installation Network","name_lower":"winshield installation network","address":"200 Lattabrook Rd","locality":"Horseheads","region":"NY","country":"US","latitude":42.1448466908455,"longitude":-76.8071903745929,"category":"","location":[42.1448466908455,-76.8071903745929]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000077c6c88b493bb6c1925f","name":"Melrose Fuel Oil Co.","name_lower":"melrose fuel oil co.","address":"215 S Washington Ave","locality":"Bergenfield","region":"NJ","country":"US","latitude":40.9206888116372,"longitude":-73.9966899021869,"category":"","location":[40.9206888116372,-73.9966899021869]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000077c6c88b493bb6c1925f","name":"Melrose Fuel Oil Co.","name_lower":"melrose fuel oil co.","address":"215 S Washington Ave","locality":"Bergenfield","region":"NJ","country":"US","latitude":40.9206888116372,"longitude":-73.9966899021869,"category":"","location":[40.9206888116372,-73.9966899021869]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000079e1bcd0419bb91acb29","name":"Intersteel Corporation","name_lower":"intersteel corporation","address":"1100 NW Loop 410 Ste 601","locality":"San Antonio","region":"TX","country":"US","latitude":29.5193535313816,"longitude":-98.5091429969049,"category":"","location":[29.5193535313816,-98.5091429969049]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000079e1bcd0419bb91acb29","name":"Intersteel Corporation","name_lower":"intersteel corporation","address":"1100 NW Loop 410 Ste 601","locality":"San Antonio","region":"TX","country":"US","latitude":29.5193535313816,"longitude":-98.5091429969049,"category":"","location":[29.5193535313816,-98.5091429969049]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00007f0e8bd446bcade021fd","name":"Always A Head","name_lower":"always a head","address":"406 N Queen St","locality":"Lancaster","region":"PA","country":"US","latitude":40.0444615927691,"longitude":-76.307092079536,"category":"","location":[40.0444615927691,-76.307092079536]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00007f0e8bd446bcade021fd","name":"Always A Head","name_lower":"always a head","address":"406 N Queen St","locality":"Lancaster","region":"PA","country":"US","latitude":40.0444615927691,"longitude":-76.307092079536,"category":"","location":[40.0444615927691,-76.307092079536]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00007f0e8bd446bcade021fd","name":"Always A Head","name_lower":"always a head","address":"406 N Queen St","locality":"Lancaster","region":"PA","country":"US","latitude":40.0444615927691,"longitude":-76.307092079536,"category":"","location":[40.0444615927691,-76.307092079536]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00007f30bfbe40ffbdc061ee","name":"AARP","name_lower":"aarp","address":"734 Wilson Ave","locality":"Mercer","region":"PA","country":"US","latitude":41.2220747267281,"longitude":-80.2245490248024,"category":"","location":[41.2220747267281,-80.2245490248024]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00007f30bfbe40ffbdc061ee","name":"AARP","name_lower":"aarp","address":"734 Wilson Ave","locality":"Mercer","region":"PA","country":"US","latitude":41.2220747267281,"longitude":-80.2245490248024,"category":"","location":[41.2220747267281,-80.2245490248024]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00008195290347b800bc15f6","name":"Alberty Asset Management","name_lower":"alberty asset management","address":"120 S Park St Ste 600","locality":"Eugene","region":"OR","country":"US","latitude":44.0502510790217,"longitude":-123.090917375294,"category":"","location":[44.0502510790217,-123.090917375294]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000821da14342060c4bf97a","name":"Granite Mountain Construction","name_lower":"granite mountain construction","address":"1098 Springbrook Ave","locality":"Bozeman","region":"MT","country":"US","latitude":45.6908855373452,"longitude":-111.078935960748,"category":"","location":[45.6908855373452,-111.078935960748]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000821da14342060c4bf97a","name":"Granite Mountain Construction","name_lower":"granite mountain construction","address":"1098 Springbrook Ave","locality":"Bozeman","region":"MT","country":"US","latitude":45.6908855373452,"longitude":-111.078935960748,"category":"","location":[45.6908855373452,-111.078935960748]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"0000844ada304379da210993","name":"Picture Perfect Installation","name_lower":"picture perfect installation","address":"3208 S Fair Ln","locality":"Tempe","region":"AZ","country":"US","latitude":33.3937755871814,"longitude":-111.976364717008,"category":"","location":[33.3937755871814,-111.976364717008]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000086b638e84904bbe57dac","name":"Kitsap Legal Services","name_lower":"kitsap legal services","address":"920 Park Ave Ste 5","locality":"Bremerton","region":"WA","country":"US","latitude":47.570431,"longitude":-122.629981,"category":"","location":[47.570431,-122.629981]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"000086b638e84904bbe57dac","name":"Kitsap Legal Services","name_lower":"kitsap legal services","address":"920 Park Ave Ste 5","locality":"Bremerton","region":"WA","country":"US","latitude":47.570431,"longitude":-122.629981,"category":"","location":[47.570431,-122.629981]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: `{"fsq_place_id":"000089467401471cabd04205","name":"Caesar's Painting and Remodeling","name_lower":"caesar's painting and remodeling","address":"4190 Suwanee Oaks Ct","locality":"Suwanee","region":"GA","country":"US","latitude":34.0730350301884,"longitude":-84.044950246614,"category":"","location":[34.0730350301884,-84.044950246614]}`,
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: `{"fsq_place_id":"00008a4f995620514ba46dd8","name":"Love's Truck Care","name_lower":"love's truck care","address":"5959 N State Road 101","locality":"Woodburn","region":"IN","country":"US","latitude":41.1410184298267,"longitude":-84.8502538490815,"category":"","location":[41.1410184298267,-84.8502538490815]}`,
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00008bc2c6234cbc7f38f2d5","name":"Fredericks Sales","name_lower":"fredericks sales","address":"3435 Collins Pl","locality":"Flushing","region":"NY","country":"US","latitude":40.7642076431651,"longitude":-73.8349099021572,"category":"","location":[40.7642076431651,-73.8349099021572]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    {
+      code: 400,
+      document: '{"fsq_place_id":"00008bc2c6234cbc7f38f2d5","name":"Fredericks Sales","name_lower":"fredericks sales","address":"3435 Collins Pl","locality":"Flushing","region":"NY","country":"US","latitude":40.7642076431651,"longitude":-73.8349099021572,"category":"","location":[40.7642076431651,-73.8349099021572]}',
+      error: 'Field `popularity` has been declared as a default sorting field, but is not found in the document.',
+      success: false
+    },
+    ... 895 more items
+  ]
+}
