@@ -12,8 +12,8 @@ pkill -f sync-all-countries || true
 # Wait a moment
 sleep 2
 
-# Start the country-by-country CSV bulk sync
-echo "📦 Starting country-by-country CSV bulk sync..."
-npx tsx csv-bulk-sync-by-country.ts
+# Start the resume-safe sync
+echo "📦 Starting resume-safe sync..."
+npx tsx resume-safe-sync.ts
 
 echo "✅ Sync process complete!"
