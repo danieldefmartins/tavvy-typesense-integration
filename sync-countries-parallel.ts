@@ -12,9 +12,10 @@ const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || process.en
 const supabase = createClient(SUPABASE_URL, SUPABASE_SERVICE_KEY);
 
 // All countries to sync (prioritized list)
+// NOTE: US is excluded - handled separately by sync-usa-states-parallel.ts
 const ALL_COUNTRIES = [
-  // Tier 1: English-speaking
-  'US', 'GB', 'AU', 'NZ', 'IE',
+  // Tier 1: English-speaking (excluding US)
+  'GB', 'AU', 'NZ', 'IE', 'CA',
   // Tier 2: Major markets
   'MX', 'DE', 'FR', 'ES', 'IT', 'JP', 'KR', 'IN', 'CN',
   // Tier 3: Latin America
