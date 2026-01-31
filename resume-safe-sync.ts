@@ -247,18 +247,18 @@ async function syncCountry(country: string, progress: SyncProgress): Promise<num
 
 async function importToTypesense(places: any[]) {
   const documents = places.map(place => ({
-    id: place.id || place.fsq_place_id,
-    fsq_id: place.fsq_place_id || place.id,
-    name: place.name,
-    country: place.country,
-    region: place.region,
-    locality: place.locality,
-    postcode: place.postcode,
-    address: place.address,
-    latitude: place.latitude,
-    longitude: place.longitude,
-    categories: place.categories || [],
-    verified: place.verified || false,
+    id: place.id || place.fsq_place_id || `place_${place.latitude}_${place.longitude}`,
+    fsq_place_id: place.fsq_place_id || place.id || '',
+    name: place.name || 'Unknown',
+    name_lower: (place.name || 'unknown').toLowerCase(),
+    address: place.address || '',
+    locality: place.locality || '',
+    region: place.region || '',
+    country: place.country || '',
+    latitude: parseFloat(place.latitude) || 0,
+    longitude: parseFloat(place.longitude) || 0,
+    location: [parseFloat(place.latitude) || 0, parseFloat(place.longitude) || 0],
+    category: place.fsq_category_labels ? place.fsq_category_labels.split(',')[0] : '',
   }));
 
   // Use upsert mode to avoid deleting existing data
