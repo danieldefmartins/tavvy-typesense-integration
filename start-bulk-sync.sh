@@ -12,8 +12,8 @@ pkill -f sync-all-countries || true
 # Wait a moment
 sleep 2
 
-# Start the new CSV bulk sync
-echo "📦 Starting CSV bulk sync..."
-npx tsx csv-bulk-sync.ts
+# Start the country-by-country CSV bulk sync
+echo "📦 Starting country-by-country CSV bulk sync..."
+npx tsx csv-bulk-sync-by-country.ts
 
 echo "✅ Sync process complete!"

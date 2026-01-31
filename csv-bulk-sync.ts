@@ -12,7 +12,8 @@ const SUPABASE_URL = process.env.SUPABASE_URL!;
 const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SERVICE_KEY!;
 const supabase = createClient(SUPABASE_URL, SUPABASE_SERVICE_KEY);
 
-const CHUNK_SIZE = 100000; // Export 100K records at a time
+const CHUNK_SIZE = 1000; // Supabase max limit per query
+const RECORDS_PER_FILE = 100000; // Group 100K records per JSONL file
 const CSV_DIR = '/tmp/typesense-csv';
 
 // Ensure CSV directory exists
