@@ -156,9 +156,10 @@ export async function searchPlaces(
 
 /**
  * Index a single place document
+ * Includes tap-based ranking data from place_signal_aggregates if available
  */
-export async function indexPlace(place: any) {
-  const document = {
+export async function indexPlace(place: any, tapData?: any) {
+  const document: any = {
     fsq_id: place.fsq_place_id,
     name: place.name,
     categories: place.category ? [place.category] : [],
@@ -176,6 +177,15 @@ export async function indexPlace(place: any) {
     website: place.website || '',
     verified: place.verified || false
   };
+  
+  // Add tap-based ranking fields if tap data is provided
+  if (tapData) {
+    document.tap_signals = tapData.signals || [];
+    document.tap_categories = tapData.categories || [];
+    document.tap_total = tapData.total || 0;
+    document.tap_quality_score = tapData.quality_score || 0;
+  }
+  
   await typesenseClient.collections('places').documents().upsert(document);
 }
 
