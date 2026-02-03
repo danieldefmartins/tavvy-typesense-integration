@@ -1,22 +1,23 @@
 import { createClient } from '@supabase/supabase-js';
 import { typesenseClient, batchIndexPlaces } from './typesense-client';
-import * as fs from 'fs';
-import * as path from 'path';
 
 const SUPABASE_URL = process.env.SUPABASE_URL!;
 const SUPABASE_SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY!;
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY);
 
-const PROGRESS_FILE = path.join(__dirname, 'sync-progress.json');
-const BATCH_SIZE = 1000; // Small batches to avoid timeouts
-const IMPORT_BUFFER_SIZE = 5000; // Import every 5K records
+// ✅ OPTIMIZED: Reduced batch sizes to prevent 503 errors
+const BATCH_SIZE = 500; // Reduced from 1000 to 500
+const IMPORT_BUFFER_SIZE = 500; // Reduced from 5000 to 500
+const DELAY_BETWEEN_IMPORTS = 2000; // 2 seconds delay between imports
+const DELAY_BETWEEN_BATCHES = 500; // 0.5 seconds delay between fetches
 
 interface SyncProgress {
   completedCountries: string[];
   completedStates: string[];
   lastOffset: { [key: string]: number };
   totalSynced: number;
+  lastUpdated: string;
 }
 
 // US states for state-by-state sync
@@ -36,20 +37,57 @@ const OTHER_COUNTRIES = [
   'NL', 'BE', 'CH', 'AT', 'PT', 'SE', 'NO', 'DK', 'FI', 'PL', 'CZ', 'HU', 'RO', 'GR', 'TR' // Europe
 ];
 
-function loadProgress(): SyncProgress {
-  if (fs.existsSync(PROGRESS_FILE)) {
-    return JSON.parse(fs.readFileSync(PROGRESS_FILE, 'utf-8'));
+// ✅ NEW: Store progress in Supabase instead of file (persists across deployments)
+async function loadProgress(): Promise<SyncProgress> {
+  try {
+    const { data, error } = await supabase
+      .from('sync_progress')
+      .select('*')
+      .eq('sync_type', 'typesense_bulk')
+      .single();
+
+    if (error && error.code !== 'PGRST116') { // PGRST116 = no rows found
+      console.error('Error loading progress:', error);
+    }
+
+    if (data) {
+      return data.progress as SyncProgress;
+    }
+  } catch (error) {
+    console.error('Error loading progress from Supabase:', error);
   }
+
+  // Return default progress
   return {
     completedCountries: [],
     completedStates: [],
     lastOffset: {},
-    totalSynced: 0
+    totalSynced: 0,
+    lastUpdated: new Date().toISOString()
   };
 }
 
-function saveProgress(progress: SyncProgress) {
-  fs.writeFileSync(PROGRESS_FILE, JSON.stringify(progress, null, 2));
+// ✅ NEW: Save progress to Supabase
+async function saveProgress(progress: SyncProgress) {
+  try {
+    progress.lastUpdated = new Date().toISOString();
+    
+    const { error } = await supabase
+      .from('sync_progress')
+      .upsert({
+        sync_type: 'typesense_bulk',
+        progress: progress,
+        updated_at: new Date().toISOString()
+      }, {
+        onConflict: 'sync_type'
+      });
+
+    if (error) {
+      console.error('Error saving progress to Supabase:', error);
+    }
+  } catch (error) {
+    console.error('Error saving progress:', error);
+  }
 }
 
 async function checkTypesenseCount(country?: string, state?: string): Promise<number> {
@@ -68,7 +106,11 @@ async function checkTypesenseCount(country?: string, state?: string): Promise<nu
     });
 
     return result.found || 0;
-  } catch (error) {
+  } catch (error: any) {
+    if (error.message && error.message.includes('503')) {
+      console.error('⚠️  Typesense server is overloaded (503), skipping count check');
+      return -1; // Return -1 to indicate server is overloaded
+    }
     console.error('Error checking Typesense count:', error);
     return 0;
   }
@@ -105,7 +147,7 @@ async function syncUSState(state: string, progress: SyncProgress): Promise<numbe
         if (error.message.includes('timeout')) {
           console.log(`   ⚠️  Timeout at offset ${currentOffset}, saving progress and retrying...`);
           progress.lastOffset[`US-${state}`] = currentOffset;
-          saveProgress(progress);
+          await saveProgress(progress);
           await new Promise(resolve => setTimeout(resolve, 5000)); // Wait 5s
           continue;
         }
@@ -122,6 +164,9 @@ async function syncUSState(state: string, progress: SyncProgress): Promise<numbe
       currentOffset += places.length;
       totalSynced += places.length;
 
+      // ✅ OPTIMIZED: Add delay between fetches
+      await new Promise(resolve => setTimeout(resolve, DELAY_BETWEEN_BATCHES));
+
       // Import when buffer is full
       if (buffer.length >= IMPORT_BUFFER_SIZE) {
         await importToTypesense(buffer);
@@ -131,7 +176,10 @@ async function syncUSState(state: string, progress: SyncProgress): Promise<numbe
         // Save progress
         progress.lastOffset[`US-${state}`] = currentOffset;
         progress.totalSynced += totalSynced;
-        saveProgress(progress);
+        await saveProgress(progress);
+
+        // ✅ OPTIMIZED: Add delay after import to let server recover
+        await new Promise(resolve => setTimeout(resolve, DELAY_BETWEEN_IMPORTS));
       }
 
       // Check if we got less than BATCH_SIZE (means we're done)
@@ -144,13 +192,16 @@ async function syncUSState(state: string, progress: SyncProgress): Promise<numbe
     if (buffer.length > 0) {
       await importToTypesense(buffer);
       console.log(`   ✓ Imported ${buffer.length} documents (${totalSynced} total for ${state})`);
+      
+      // ✅ OPTIMIZED: Add delay after final import
+      await new Promise(resolve => setTimeout(resolve, DELAY_BETWEEN_IMPORTS));
     }
 
     // Mark state as completed
     progress.completedStates.push(state);
     delete progress.lastOffset[`US-${state}`];
     progress.totalSynced += totalSynced;
-    saveProgress(progress);
+    await saveProgress(progress);
 
     console.log(`   ✅ ${state} complete! Synced ${totalSynced} places`);
     return totalSynced;
@@ -158,8 +209,15 @@ async function syncUSState(state: string, progress: SyncProgress): Promise<numbe
   } catch (error: any) {
     console.error(`   ❌ Error syncing ${state}:`, error.message);
     progress.lastOffset[`US-${state}`] = progress.lastOffset[`US-${state}`] || 0;
-    saveProgress(progress);
-    throw error;
+    await saveProgress(progress);
+    
+    // ✅ OPTIMIZED: If 503 error, wait longer before continuing
+    if (error.message && error.message.includes('503')) {
+      console.log(`   ⚠️  Server overloaded, waiting 30 seconds before continuing...`);
+      await new Promise(resolve => setTimeout(resolve, 30000));
+    }
+    
+    return 0; // Return 0 instead of throwing to continue with other states
   }
 }
 
@@ -193,7 +251,7 @@ async function syncCountry(country: string, progress: SyncProgress): Promise<num
         if (error.message.includes('timeout')) {
           console.log(`   ⚠️  Timeout at offset ${currentOffset}, saving progress and retrying...`);
           progress.lastOffset[country] = currentOffset;
-          saveProgress(progress);
+          await saveProgress(progress);
           await new Promise(resolve => setTimeout(resolve, 5000));
           continue;
         }
@@ -209,6 +267,9 @@ async function syncCountry(country: string, progress: SyncProgress): Promise<num
       currentOffset += places.length;
       totalSynced += places.length;
 
+      // ✅ OPTIMIZED: Add delay between fetches
+      await new Promise(resolve => setTimeout(resolve, DELAY_BETWEEN_BATCHES));
+
       if (buffer.length >= IMPORT_BUFFER_SIZE) {
         await importToTypesense(buffer);
         console.log(`   ✓ Imported ${buffer.length} documents (${totalSynced} total for ${country})`);
@@ -216,7 +277,10 @@ async function syncCountry(country: string, progress: SyncProgress): Promise<num
         
         progress.lastOffset[country] = currentOffset;
         progress.totalSynced += totalSynced;
-        saveProgress(progress);
+        await saveProgress(progress);
+
+        // ✅ OPTIMIZED: Add delay after import
+        await new Promise(resolve => setTimeout(resolve, DELAY_BETWEEN_IMPORTS));
       }
 
       if (places.length < BATCH_SIZE) {
@@ -227,12 +291,15 @@ async function syncCountry(country: string, progress: SyncProgress): Promise<num
     if (buffer.length > 0) {
       await importToTypesense(buffer);
       console.log(`   ✓ Imported ${buffer.length} documents (${totalSynced} total for ${country})`);
+      
+      // ✅ OPTIMIZED: Add delay after final import
+      await new Promise(resolve => setTimeout(resolve, DELAY_BETWEEN_IMPORTS));
     }
 
     progress.completedCountries.push(country);
     delete progress.lastOffset[country];
     progress.totalSynced += totalSynced;
-    saveProgress(progress);
+    await saveProgress(progress);
 
     console.log(`   ✅ ${country} complete! Synced ${totalSynced} places`);
     return totalSynced;
@@ -240,8 +307,15 @@ async function syncCountry(country: string, progress: SyncProgress): Promise<num
   } catch (error: any) {
     console.error(`   ❌ Error syncing ${country}:`, error.message);
     progress.lastOffset[country] = progress.lastOffset[country] || 0;
-    saveProgress(progress);
-    throw error;
+    await saveProgress(progress);
+    
+    // ✅ OPTIMIZED: If 503 error, wait longer before continuing
+    if (error.message && error.message.includes('503')) {
+      console.log(`   ⚠️  Server overloaded, waiting 30 seconds before continuing...`);
+      await new Promise(resolve => setTimeout(resolve, 30000));
+    }
+    
+    return 0; // Return 0 instead of throwing to continue with other countries
   }
 }
 
@@ -252,42 +326,39 @@ async function importToTypesense(places: any[]) {
 
 async function main() {
   console.log('╔════════════════════════════════════════════════════════╗');
-  console.log('║     Resume-Safe Typesense Sync                        ║');
+  console.log('║     Resume-Safe Typesense Sync (OPTIMIZED)           ║');
   console.log('╚════════════════════════════════════════════════════════╝\n');
 
-  const progress = loadProgress();
+  const progress = await loadProgress();
   
   console.log('📊 Current progress:');
   console.log(`   Completed countries: ${progress.completedCountries.length}`);
   console.log(`   Completed US states: ${progress.completedStates.length}/51`);
   console.log(`   Total synced so far: ${progress.totalSynced.toLocaleString()}`);
+  console.log(`   Last updated: ${progress.lastUpdated}`);
 
   // Check current Typesense count
   const currentCount = await checkTypesenseCount();
-  console.log(`   Current Typesense count: ${currentCount.toLocaleString()}\n`);
+  if (currentCount >= 0) {
+    console.log(`   Current Typesense count: ${currentCount.toLocaleString()}\n`);
+  } else {
+    console.log(`   ⚠️  Typesense server overloaded, skipping count check\n`);
+  }
 
   let grandTotal = 0;
 
   // Sync US states
   console.log('🇺🇸 Starting US state-by-state sync...');
   for (const state of US_STATES) {
-    try {
-      const synced = await syncUSState(state, progress);
-      grandTotal += synced;
-    } catch (error) {
-      console.error(`Failed to sync ${state}, will retry on next run`);
-    }
+    const synced = await syncUSState(state, progress);
+    grandTotal += synced;
   }
 
   // Sync other countries
   console.log('\n🌍 Starting other countries sync...');
   for (const country of OTHER_COUNTRIES) {
-    try {
-      const synced = await syncCountry(country, progress);
-      grandTotal += synced;
-    } catch (error) {
-      console.error(`Failed to sync ${country}, will retry on next run`);
-    }
+    const synced = await syncCountry(country, progress);
+    grandTotal += synced;
   }
 
   console.log('\n╔════════════════════════════════════════════════════════╗');
@@ -297,7 +368,11 @@ async function main() {
   console.log(`📊 Total synced overall: ${progress.totalSynced.toLocaleString()}`);
   
   const finalCount = await checkTypesenseCount();
-  console.log(`📊 Final Typesense count: ${finalCount.toLocaleString()}`);
+  if (finalCount >= 0) {
+    console.log(`📊 Final Typesense count: ${finalCount.toLocaleString()}`);
+  } else {
+    console.log(`⚠️  Typesense server still recovering, count unavailable`);
+  }
 }
 
 main().catch(console.error);

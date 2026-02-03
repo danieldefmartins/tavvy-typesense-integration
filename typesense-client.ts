@@ -1,6 +1,6 @@
 /**
- * Typesense Client Configuration for Tavvy
- * Handles search for 104M+ places
+ * Typesense Client Configuration for Tavvy (OPTIMIZED)
+ * Handles search for 104M+ places with improved error handling
  */
 
 import Typesense from 'typesense';
@@ -11,7 +11,7 @@ const TYPESENSE_PORT = process.env.TYPESENSE_PORT || '8108';
 const TYPESENSE_PROTOCOL = process.env.TYPESENSE_PROTOCOL || 'https';
 const TYPESENSE_API_KEY = process.env.TYPESENSE_API_KEY || '';
 
-// Initialize Typesense client
+// ✅ OPTIMIZED: Better retry configuration with exponential backoff
 export const typesenseClient = new Typesense.Client({
   nodes: [
     {
@@ -21,28 +21,35 @@ export const typesenseClient = new Typesense.Client({
     },
   ],
   apiKey: TYPESENSE_API_KEY,
-  connectionTimeoutSeconds: 10,
-  retryIntervalSeconds: 0.1,
+  connectionTimeoutSeconds: 30, // Increased from 10 to 30
+  retryIntervalSeconds: 2, // Increased from 0.1 to 2 (exponential backoff)
   numRetries: 3,
+  sendApiKeyAsQueryParam: true, // Better for some deployments
 });
 
 // Collection schema for places
 export const PLACES_COLLECTION_SCHEMA = {
   name: 'places',
   fields: [
-    { name: 'fsq_place_id', type: 'string', facet: false },
+    { name: 'fsq_id', type: 'string', facet: false },
     { name: 'name', type: 'string', facet: false },
     { name: 'name_lower', type: 'string', facet: false }, // For case-insensitive search
-    { name: 'address', type: 'string', facet: false, optional: true },
-    { name: 'locality', type: 'string', facet: true, optional: true }, // City
-    { name: 'region', type: 'string', facet: true, optional: true }, // State
-    { name: 'country', type: 'string', facet: true },
-    { name: 'latitude', type: 'float', facet: false },
-    { name: 'longitude', type: 'float', facet: false },
-    { name: 'category', type: 'string', facet: true, optional: true },
-    { name: 'location', type: 'geopoint' }, // For geo search: [lat, lng]
+    { name: 'categories', type: 'string[]', facet: true, optional: true },
+    { name: 'location_address', type: 'string', facet: false, optional: true },
+    { name: 'location_locality', type: 'string', facet: true, optional: true }, // City
+    { name: 'location_region', type: 'string', facet: true, optional: true }, // State
+    { name: 'location_country', type: 'string', facet: true },
+    { name: 'location_postcode', type: 'string', facet: false, optional: true },
+    { name: 'geocodes_lat', type: 'float', facet: false },
+    { name: 'geocodes_lng', type: 'float', facet: false },
+    { name: 'rating', type: 'float', facet: false, optional: true },
+    { name: 'popularity', type: 'int32', facet: false, optional: true },
+    { name: 'price', type: 'int32', facet: false, optional: true },
+    { name: 'tel', type: 'string', facet: false, optional: true },
+    { name: 'website', type: 'string', facet: false, optional: true },
+    { name: 'verified', type: 'bool', facet: true, optional: true },
   ],
-  default_sorting_field: 'name_lower', // Sort by name by default
+  default_sorting_field: 'popularity', // Sort by popularity by default
 };
 
 /**
@@ -105,7 +112,7 @@ export async function searchPlaces(
   // Build search parameters
   const searchParameters: any = {
     q: query,
-    query_by: 'name,locality,address',
+    query_by: 'name,location_locality,location_address',
     per_page: limit,
     page: 1,
   };
@@ -116,7 +123,7 @@ export async function searchPlaces(
     searchParameters.sort_by = `location(${userLat}, ${userLng}):asc`; // Sort by distance
   } else if (userCountry) {
     // Filter by country if no coordinates
-    searchParameters.filter_by = `country:=${userCountry}`;
+    searchParameters.filter_by = `location_country:=${userCountry}`;
   }
 
   try {
@@ -129,14 +136,14 @@ export async function searchPlaces(
     const places: PlaceSearchResult[] = (searchResults.hits || []).map((hit: any) => {
       const doc = hit.document;
       const result: PlaceSearchResult = {
-        fsq_place_id: doc.fsq_place_id,
+        fsq_place_id: doc.fsq_id,
         name: doc.name,
-        address: doc.address,
-        locality: doc.locality,
-        region: doc.region,
-        country: doc.country,
-        latitude: doc.latitude,
-        longitude: doc.longitude,
+        address: doc.location_address,
+        locality: doc.location_locality,
+        region: doc.location_region,
+        country: doc.location_country,
+        latitude: doc.geocodes_lat,
+        longitude: doc.geocodes_lng,
       };
 
       // Add distance if geo search was used
@@ -162,14 +169,15 @@ export async function indexPlace(place: any, tapData?: any) {
   const document: any = {
     fsq_id: place.fsq_place_id,
     name: place.name,
-    categories: place.category ? [place.category] : [],
+    name_lower: place.name?.toLowerCase() || '',
+    categories: place.fsq_category_labels ? place.fsq_category_labels.split(',') : [],
     location_address: place.address || '',
     location_locality: place.locality || '',
     location_region: place.region || '',
-    location_country: place.country,
+    location_country: place.country || '',
     location_postcode: place.postcode || '',
-    geocodes_lat: place.latitude,
-    geocodes_lng: place.longitude,
+    geocodes_lat: place.latitude || 0,
+    geocodes_lng: place.longitude || 0,
     rating: place.rating || 0,
     popularity: place.popularity || 0,
     price: place.price || 0,
@@ -190,12 +198,17 @@ export async function indexPlace(place: any, tapData?: any) {
 }
 
 /**
- * Batch index places (for bulk import)
+ * Batch index places (for bulk import) - OPTIMIZED
  */
 export async function batchIndexPlaces(places: any[]) {
+  if (!places || places.length === 0) {
+    return;
+  }
+
   const documents = places.map((place) => ({
     fsq_id: place.fsq_place_id || place.id || `place_${place.latitude}_${place.longitude}`,
     name: place.name || 'Unknown',
+    name_lower: (place.name || 'unknown').toLowerCase(),
     categories: place.fsq_category_labels ? place.fsq_category_labels.split(',') : [],
     location_address: place.address || '',
     location_locality: place.locality || '',
@@ -212,14 +225,46 @@ export async function batchIndexPlaces(places: any[]) {
     verified: false
   }));
 
-  // Import in batches of 1000
-  const batchSize = 1000;
+  // ✅ OPTIMIZED: Smaller batches to prevent 503 errors
+  const batchSize = 250; // Reduced from 1000 to 250
+  const delayBetweenBatches = 1000; // 1 second delay between batches
+  
   for (let i = 0; i < documents.length; i += batchSize) {
     const batch = documents.slice(i, i + batchSize);
-    await typesenseClient
-      .collections('places')
-      .documents()
-      .import(batch, { action: 'upsert' });
-    console.log(`Indexed ${Math.min(i + batchSize, documents.length)} / ${documents.length} places`);
+    
+    try {
+      await typesenseClient
+        .collections('places')
+        .documents()
+        .import(batch, { action: 'upsert' });
+      
+      console.log(`   Indexed ${Math.min(i + batchSize, documents.length)} / ${documents.length} places`);
+      
+      // ✅ OPTIMIZED: Add delay between batches to prevent overload
+      if (i + batchSize < documents.length) {
+        await new Promise(resolve => setTimeout(resolve, delayBetweenBatches));
+      }
+    } catch (error: any) {
+      console.error(`   ⚠️  Error importing batch at offset ${i}:`, error.message);
+      
+      // ✅ OPTIMIZED: If 503 error, wait longer and retry once
+      if (error.message && error.message.includes('503')) {
+        console.log(`   ⚠️  Server overloaded, waiting 10 seconds and retrying...`);
+        await new Promise(resolve => setTimeout(resolve, 10000));
+        
+        try {
+          await typesenseClient
+            .collections('places')
+            .documents()
+            .import(batch, { action: 'upsert' });
+          console.log(`   ✓ Retry successful for batch at offset ${i}`);
+        } catch (retryError: any) {
+          console.error(`   ❌ Retry failed for batch at offset ${i}:`, retryError.message);
+          throw retryError; // Throw to trigger outer error handling
+        }
+      } else {
+        throw error;
+      }
+    }
   }
 }
