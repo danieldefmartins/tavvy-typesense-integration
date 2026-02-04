@@ -6,10 +6,10 @@ const SUPABASE_SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY!;
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY);
 
-// ✅ OPTIMIZED: Reduced batch sizes to prevent 503 errors
-const BATCH_SIZE = 500; // Reduced from 1000 to 500
-const IMPORT_BUFFER_SIZE = 500; // Reduced from 5000 to 500
-const DELAY_BETWEEN_IMPORTS = 2000; // 2 seconds delay between imports
+// ✅ OPTIMIZED: Batch sizes optimized for speed while maintaining stability
+const BATCH_SIZE = 500; // Fetch size from Supabase
+const IMPORT_BUFFER_SIZE = 1000; // Increased from 500 to 1000 (2x speed)
+const DELAY_BETWEEN_IMPORTS = 1000; // Reduced from 2000ms to 1000ms (2x speed)
 const DELAY_BETWEEN_BATCHES = 500; // 0.5 seconds delay between fetches
 
 interface SyncProgress {
