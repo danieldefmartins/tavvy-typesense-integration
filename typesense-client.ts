@@ -178,6 +178,7 @@ export async function indexPlace(place: any, tapData?: any) {
     location_postcode: place.postcode || '',
     geocodes_lat: place.latitude || 0,
     geocodes_lng: place.longitude || 0,
+    location: [place.latitude || 0, place.longitude || 0], // Geopoint for radius filtering
     rating: place.rating || 0,
     popularity: place.popularity || 0,
     price: place.price || 0,
@@ -217,6 +218,7 @@ export async function batchIndexPlaces(places: any[]) {
     location_postcode: place.postcode || '',
     geocodes_lat: place.latitude || 0,
     geocodes_lng: place.longitude || 0,
+    location: [place.latitude || 0, place.longitude || 0], // Geopoint for radius filtering
     rating: 0,
     popularity: 0,
     price: 0,
