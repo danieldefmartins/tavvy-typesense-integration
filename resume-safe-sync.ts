@@ -175,7 +175,7 @@ async function syncUSState(state: string, progress: SyncProgress): Promise<numbe
         
         // Save progress
         progress.lastOffset[`US-${state}`] = currentOffset;
-        progress.totalSynced += totalSynced;
+        // Note: totalSynced will be added at state completion, not here
         await saveProgress(progress);
 
         // ✅ OPTIMIZED: Add delay after import to let server recover
@@ -276,7 +276,7 @@ async function syncCountry(country: string, progress: SyncProgress): Promise<num
         buffer = [];
         
         progress.lastOffset[country] = currentOffset;
-        progress.totalSynced += totalSynced;
+        // Note: totalSynced will be added at country completion, not here
         await saveProgress(progress);
 
         // ✅ OPTIMIZED: Add delay after import
