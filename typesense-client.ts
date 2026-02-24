@@ -28,28 +28,32 @@ export const typesenseClient = new Typesense.Client({
 });
 
 // Collection schema for places
+// Fields with index:false are stored on disk (returned in results) but NOT loaded into RAM.
+// This saves ~40-50% memory for 65M+ docs.
 export const PLACES_COLLECTION_SCHEMA = {
   name: 'places',
   fields: [
+    // Indexed fields (used in query_by, filter_by, sort_by)
     { name: 'fsq_id', type: 'string', facet: false },
     { name: 'name', type: 'string', facet: false },
-    { name: 'name_lower', type: 'string', facet: false }, // For case-insensitive search
     { name: 'categories', type: 'string[]', facet: true, optional: true },
-    { name: 'location_address', type: 'string', facet: false, optional: true },
-    { name: 'location_locality', type: 'string', facet: true, optional: true }, // City
-    { name: 'location_region', type: 'string', facet: true, optional: true }, // State
+    { name: 'location_locality', type: 'string', facet: true, optional: true },
+    { name: 'location_region', type: 'string', facet: true, optional: true },
     { name: 'location_country', type: 'string', facet: true },
-    { name: 'location_postcode', type: 'string', facet: false, optional: true },
     { name: 'geocodes_lat', type: 'float', facet: false },
     { name: 'geocodes_lng', type: 'float', facet: false },
-    { name: 'rating', type: 'float', facet: false, optional: true },
     { name: 'popularity', type: 'int32', facet: false, optional: true },
-    { name: 'price', type: 'int32', facet: false, optional: true },
-    { name: 'tel', type: 'string', facet: false, optional: true },
-    { name: 'website', type: 'string', facet: false, optional: true },
     { name: 'verified', type: 'bool', facet: true, optional: true },
+    // Display-only fields (stored on disk, not in RAM)
+    { name: 'location_address', type: 'string', facet: false, optional: true, index: false },
+    { name: 'location_postcode', type: 'string', facet: false, optional: true, index: false },
+    { name: 'tel', type: 'string', facet: false, optional: true, index: false },
+    { name: 'website', type: 'string', facet: false, optional: true, index: false },
+    { name: 'email', type: 'string', facet: false, optional: true, index: false },
+    { name: 'instagram', type: 'string', facet: false, optional: true, index: false },
+    { name: 'facebook_id', type: 'string', facet: false, optional: true, index: false },
   ],
-  default_sorting_field: 'popularity', // Sort by popularity by default
+  default_sorting_field: 'popularity',
 };
 
 /**
@@ -112,7 +116,7 @@ export async function searchPlaces(
   // Build search parameters
   const searchParameters: any = {
     q: query,
-    query_by: 'name,location_locality,location_address',
+    query_by: 'name,location_locality,categories',
     per_page: limit,
     page: 1,
   };
@@ -169,7 +173,6 @@ export async function indexPlace(place: any, tapData?: any) {
   const document: any = {
     fsq_id: place.fsq_place_id,
     name: place.name,
-    name_lower: place.name?.toLowerCase() || '',
     categories: place.fsq_category_labels ? place.fsq_category_labels.split(',') : [],
     location_address: place.address || '',
     location_locality: place.locality || '',
@@ -178,12 +181,13 @@ export async function indexPlace(place: any, tapData?: any) {
     location_postcode: place.postcode || '',
     geocodes_lat: place.latitude || 0,
     geocodes_lng: place.longitude || 0,
-    location: [place.latitude || 0, place.longitude || 0], // Geopoint for radius filtering
-    rating: place.rating || 0,
+    location: [place.latitude || 0, place.longitude || 0],
     popularity: place.popularity || 0,
-    price: place.price || 0,
     tel: place.tel || '',
     website: place.website || '',
+    email: place.email || '',
+    instagram: place.instagram || '',
+    facebook_id: place.facebook_id || '',
     verified: place.verified || false
   };
   
@@ -209,7 +213,6 @@ export async function batchIndexPlaces(places: any[]) {
   const documents = places.map((place) => ({
     fsq_id: place.fsq_place_id || place.id || `place_${place.latitude}_${place.longitude}`,
     name: place.name || 'Unknown',
-    name_lower: (place.name || 'unknown').toLowerCase(),
     categories: place.fsq_category_labels ? place.fsq_category_labels.split(',') : [],
     location_address: place.address || '',
     location_locality: place.locality || '',
@@ -218,12 +221,13 @@ export async function batchIndexPlaces(places: any[]) {
     location_postcode: place.postcode || '',
     geocodes_lat: place.latitude || 0,
     geocodes_lng: place.longitude || 0,
-    location: [place.latitude || 0, place.longitude || 0], // Geopoint for radius filtering
-    rating: 0,
+    location: [place.latitude || 0, place.longitude || 0],
     popularity: 0,
-    price: 0,
     tel: place.tel || '',
     website: place.website || '',
+    email: place.email || '',
+    instagram: place.instagram || '',
+    facebook_id: place.facebook_id || '',
     verified: false
   }));
 
